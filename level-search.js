@@ -1,5 +1,5 @@
 const DATA_URL = "./phoenix2_songs.json";
-console.info("level-search.js update-16 loaded");
+console.info("level-search.js update-17 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
@@ -97,6 +97,25 @@ function defaultLevelForType(type) {
   return "2";
 }
 
+
+function levelItemsForType(type) {
+  return type === "coop" ? COOP_VALUES : [...LEVEL_NUMBERS, BONUS_LEVEL];
+}
+
+function levelLabelForSlider(type, item) {
+  return type === "coop" ? `${item}인` : String(item);
+}
+
+function indexForSelectedLevel(type, selected) {
+  const items = levelItemsForType(type);
+  const normalizedSelected = normalizeLevelValue(selected);
+  const foundIndex = items.findIndex((item) =>
+    normalizeLevelValue(buildLevelValue(type, item)) === normalizedSelected
+  );
+  return foundIndex >= 0 ? foundIndex : 0;
+}
+
+
 function renderStepButtons() {
   $stepButtons.forEach((button) => {
     const active = button.dataset.type === selectedType;
@@ -106,19 +125,39 @@ function renderStepButtons() {
 }
 
 function renderLevelButtons() {
-  const items = selectedType === "coop" ? COOP_VALUES : [...LEVEL_NUMBERS, BONUS_LEVEL];
+  const items = levelItemsForType(selectedType);
+  const selectedIndex = indexForSelectedLevel(selectedType, selectedLevel);
+  const maxIndex = Math.max(items.length - 1, 0);
+  const selectedItem = items[selectedIndex] ?? items[0];
+  const selectedLabel = levelLabelForSlider(selectedType, selectedItem);
+  const progress = maxIndex === 0 ? 0 : (selectedIndex / maxIndex) * 100;
+  const firstLabel = levelLabelForSlider(selectedType, items[0]);
+  const lastLabel = levelLabelForSlider(selectedType, items[maxIndex]);
 
   $levelButtons.classList.toggle("coop-mode", selectedType === "coop");
-  $levelButtons.innerHTML = items.map((item) => {
-    const value = buildLevelValue(selectedType, item);
-    const label = selectedType === "coop" ? `${item}인` : String(item);
-    const active = normalizeLevelValue(value) === normalizeLevelValue(selectedLevel);
-    return `
-      <button class="level-select-button${active ? " active" : ""}" type="button" data-level="${escapeHtml(value)}" aria-pressed="${active}">
-        ${escapeHtml(label)}
-      </button>
-    `;
-  }).join("");
+  $levelButtons.classList.add("range-mode");
+  $levelButtons.innerHTML = `
+    <div class="range-level-ui ${selectedType === "coop" ? "coop-range-ui" : ""}">
+      <div class="range-value-row">
+        <span class="range-value-label">${escapeHtml(selectedLabel)}</span>
+      </div>
+      <input
+        id="levelSlider"
+        class="level-range-input"
+        type="range"
+        min="0"
+        max="${maxIndex}"
+        step="1"
+        value="${selectedIndex}"
+        aria-label="레벨 선택"
+        style="--slider-progress: ${progress}%"
+      />
+      <div class="range-scale" aria-hidden="true">
+        <span>${escapeHtml(firstLabel)}</span>
+        <span>${escapeHtml(lastLabel)}</span>
+      </div>
+    </div>
+  `;
 }
 
 function levelChips(values, selectedValue = null) {
@@ -235,10 +274,25 @@ $stepButtons.forEach((button) => {
   });
 });
 
-$levelButtons.addEventListener("click", (event) => {
-  const button = event.target.closest(".level-select-button");
-  if (!button) return;
-  selectedLevel = button.dataset.level;
+$levelButtons.addEventListener("input", (event) => {
+  const input = event.target.closest(".level-range-input");
+  if (!input) return;
+
+  const items = levelItemsForType(selectedType);
+  const index = Number(input.value);
+  const item = items[index] ?? items[0];
+  selectedLevel = buildLevelValue(selectedType, item);
+  render();
+});
+
+$levelButtons.addEventListener("change", (event) => {
+  const input = event.target.closest(".level-range-input");
+  if (!input) return;
+
+  const items = levelItemsForType(selectedType);
+  const index = Number(input.value);
+  const item = items[index] ?? items[0];
+  selectedLevel = buildLevelValue(selectedType, item);
   render();
 });
 
