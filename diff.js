@@ -1,5 +1,5 @@
 const SONGS_URL = "./phoenix2_songs.json";
-console.info("diff.js update-13 loaded");
+console.info("diff.js update-14 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
@@ -231,7 +231,7 @@ function newSongCardTemplate(song) {
 
   const channelName = CHANNEL_NAMES[song.channel] ?? "Unknown";
   return `
-    <article class="card diff-card new-song-card">
+    <article class="card diff-card diff-new-song-card">
       <div class="card-head">
         <div>
           <h2 class="title-ko">${escapeHtml(song.titleKo || song.titleEn || "제목 없음")}</h2>
@@ -270,23 +270,47 @@ function getChangedCountByChannel() {
   return counts;
 }
 
+function getNewItems() {
+  const ids = Array.isArray(diffData.newSongs) ? diffData.newSongs : FALLBACK_NEW_SONG_IDS;
+  return ids
+    .map((id) => songMap.get(id))
+    .filter(Boolean);
+}
+
+function getCountByChannel(items) {
+  const counts = new Map();
+  items.forEach((song) => {
+    counts.set(song.channel, (counts.get(song.channel) || 0) + 1);
+  });
+  return counts;
+}
+
 function renderChannelFilter() {
   if (!$channelFilter) return;
 
-  if (currentMode !== "changed") {
+  if (currentMode === "removed") {
     currentChannel = "all";
     $channelFilter.innerHTML = "";
     return;
   }
 
-  const counts = getChangedCountByChannel();
-  const buttons = Object.entries(CHANNEL_NAMES)
-    .map(([channel, name]) => ({
-      channel,
-      label: `${channelCode(channel)} ${name}`,
-      count: counts.get(Number(channel)) || 0,
-    }))
-    .filter((item) => item.count > 0);
+  const sourceItems = currentMode === "new"
+    ? getNewItems()
+    : getChangedItems().map(({ song }) => song).filter(Boolean);
+
+  const counts = getCountByChannel(sourceItems);
+  const total = sourceItems.length;
+
+  const buttons = [
+    { channel: "all", label: "전체", count: total },
+    ...Object.entries(CHANNEL_NAMES)
+      .map(([channel, name]) => ({
+        channel,
+        label: `${channelCode(channel)} ${name}`,
+        count: counts.get(Number(channel)) || 0,
+      }))
+      .filter((item) => item.count > 0),
+  ];
 
   if (!buttons.length) {
     currentChannel = "all";
@@ -294,11 +318,8 @@ function renderChannelFilter() {
     return;
   }
 
-  if (
-    currentChannel === "all" ||
-    !buttons.some((item) => String(item.channel) === String(currentChannel))
-  ) {
-    currentChannel = buttons[0].channel;
+  if (!buttons.some((item) => String(item.channel) === String(currentChannel))) {
+    currentChannel = "all";
   }
 
   $channelFilter.innerHTML = buttons.map((item) => {
@@ -318,7 +339,7 @@ function renderChannelFilter() {
 
   Array.from($channelFilter.querySelectorAll(".diff-channel-button")).forEach((button) => {
     button.addEventListener("click", () => {
-      currentChannel = button.dataset.channel || buttons[0].channel;
+      currentChannel = button.dataset.channel || "all";
       render();
     });
   });
@@ -326,7 +347,7 @@ function renderChannelFilter() {
 
 function setMode(mode) {
   currentMode = mode;
-  currentChannel = mode === "changed" ? currentChannel : "all";
+  currentChannel = "all";
 
   $buttons.forEach((button) => {
     const active = button.dataset.mode === currentMode;
@@ -377,7 +398,7 @@ function renderChangedSongs() {
   });
 
   const channelText = currentChannel === "all"
-    ? "채널 미선택"
+    ? "전체"
     : `${channelCode(currentChannel)} ${CHANNEL_NAMES[Number(currentChannel)] || "Unknown"}`;
 
   $count.textContent = `변경곡 · ${channelText} · ${items.length.toLocaleString("ko-KR")}개`;
@@ -393,13 +414,20 @@ function renderChangedSongs() {
 function renderNewSongs() {
   renderChannelFilter();
 
-  const ids = Array.isArray(diffData.newSongs) ? diffData.newSongs : FALLBACK_NEW_SONG_IDS;
-  const items = ids
-    .map((id) => songMap.get(id))
-    .filter(Boolean)
-    .sort(compareSongTitle);
+  let items = getNewItems();
 
-  $count.textContent = `신곡 · ${items.length.toLocaleString("ko-KR")}개`;
+  if (currentChannel !== "all") {
+    const selectedChannel = Number(currentChannel);
+    items = items.filter((song) => song.channel === selectedChannel);
+  }
+
+  items.sort(compareSongTitle);
+
+  const channelText = currentChannel === "all"
+    ? "전체"
+    : `${channelCode(currentChannel)} ${CHANNEL_NAMES[Number(currentChannel)] || "Unknown"}`;
+
+  $count.textContent = `신곡 · ${channelText} · ${items.length.toLocaleString("ko-KR")}개`;
   if (!items.length) {
     $results.innerHTML = '<div class="empty">표시할 신곡이 없습니다.</div>';
     return;

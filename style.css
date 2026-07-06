@@ -1246,3 +1246,37 @@ button:hover { filter: brightness(1.08); }
     radial-gradient(circle at top left, rgba(122, 244, 153, 0.26), transparent 42%),
     linear-gradient(180deg, rgba(27, 76, 43, 0.98), rgba(17, 31, 25, 0.98));
 }
+
+
+/* update-14: 피닉스2 변경사항 탭/필터 보정 */
+.diff-mode-button.changed.active {
+  border-color: rgba(255, 217, 92, 0.82) !important;
+  background:
+    radial-gradient(circle at top left, rgba(255, 217, 92, 0.28), transparent 42%),
+    linear-gradient(180deg, rgba(108, 84, 22, 0.98), rgba(45, 35, 18, 0.98)) !important;
+}
+
+.diff-mode-button.changed.active .mode-title,
+.diff-mode-button.changed.active .mode-sub {
+  color: #fff8d9;
+}
+
+.diff-new-song-card {
+  border-color: rgba(87, 101, 128, 0.72) !important;
+  background:
+    radial-gradient(circle at top right, rgba(124, 167, 255, 0.07), transparent 34%),
+    linear-gradient(180deg, rgba(25, 32, 47, 0.98), rgba(18, 24, 36, 0.98)) !important;
+}
+
+.diff-new-song-card .channel {
+  border-color: rgba(109, 134, 182, 0.22);
+  background: rgba(37, 48, 70, 0.78);
+}
+
+.diff-channel-filter {
+  margin-top: 2px;
+}
+
+.diff-channel-button.active {
+  border-color: rgba(124, 167, 255, 0.88);
+}
