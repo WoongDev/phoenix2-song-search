@@ -1,4 +1,5 @@
 const SONGS_URL = "./phoenix2_songs.json";
+console.info("diff.js update-12 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
