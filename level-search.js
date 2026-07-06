@@ -1,5 +1,5 @@
 const DATA_URL = "./phoenix2_songs.json";
-console.info("level-search.js update-19 loaded");
+console.info("level-search.js update-20 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
