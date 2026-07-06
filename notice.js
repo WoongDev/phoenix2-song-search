@@ -44,15 +44,11 @@ function pickLatestNotice(notices) {
 }
 
 function setNoticeExpanded(panel, expanded) {
-  const toggle = panel.querySelector(".notice-toggle");
   const detail = panel.querySelector(".notice-detail");
-  const state = panel.querySelector(".notice-state");
 
   panel.classList.toggle("notice-expanded", expanded);
-  toggle?.setAttribute("aria-expanded", String(expanded));
-
+  panel.setAttribute("aria-expanded", String(expanded));
   if (detail) detail.hidden = !expanded;
-  if (state) state.textContent = expanded ? "접기" : "펼치기";
 }
 
 async function loadLatestNotice() {
@@ -74,23 +70,31 @@ async function loadLatestNotice() {
 
     panel.hidden = false;
     panel.classList.remove("notice-expanded");
+    panel.setAttribute("role", "button");
+    panel.setAttribute("tabindex", "0");
+    panel.setAttribute("aria-expanded", "false");
+    panel.setAttribute("aria-controls", detailId);
+
     panel.innerHTML = `
-      <button class="notice-toggle" type="button" aria-expanded="false" aria-controls="${detailId}">
-        <span class="notice-summary">
-          <span class="notice-head">
-            <span class="notice-label">공지사항</span>
-            ${latest.date ? `<time class="notice-date" datetime="${escapeHtml(latest.date)}">${formatNoticeDate(latest.date)}</time>` : ""}
-          </span>
-          <strong class="notice-main-title">${escapeHtml(latest.title ?? "공지")}</strong>
+      <div class="notice-summary">
+        <span class="notice-head">
+          <span class="notice-label">공지사항</span>
+          ${latest.date ? `<time class="notice-date" datetime="${escapeHtml(latest.date)}">${formatNoticeDate(latest.date)}</time>` : ""}
         </span>
-        <span class="notice-state" aria-hidden="true">펼치기</span>
-      </button>
+        <strong class="notice-main-title">${escapeHtml(latest.title ?? "공지")}</strong>
+      </div>
       <div id="${detailId}" class="notice-detail" hidden>
         ${getNoticeBodyHtml(latest)}
       </div>
     `;
 
-    panel.querySelector(".notice-toggle")?.addEventListener("click", () => {
+    panel.addEventListener("click", () => {
+      setNoticeExpanded(panel, !panel.classList.contains("notice-expanded"));
+    });
+
+    panel.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter" && event.key !== " ") return;
+      event.preventDefault();
       setNoticeExpanded(panel, !panel.classList.contains("notice-expanded"));
     });
   } catch (error) {

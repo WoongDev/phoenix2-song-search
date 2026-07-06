@@ -1871,3 +1871,191 @@ button:hover { filter: brightness(1.08); }
 .level-range-input:active::-moz-range-thumb {
   transform: scale(1.04);
 }
+
+
+/* update-19: 공지/검색/레벨/변경사항 디테일 조정 */
+
+/* 공지사항: 별도 펼치기 버튼 없이 카드 전체 클릭 */
+.notice-panel {
+  cursor: pointer;
+  padding: 14px 16px;
+}
+
+.notice-panel:focus-visible {
+  outline: 3px solid rgba(124, 167, 255, 0.42);
+  outline-offset: 3px;
+}
+
+.notice-panel::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin-top: -19px;
+  margin-left: auto;
+  border-right: 2px solid rgba(210, 222, 255, 0.62);
+  border-bottom: 2px solid rgba(210, 222, 255, 0.62);
+  transform: rotate(45deg);
+  transition: transform 0.16s ease;
+}
+
+.notice-panel.notice-expanded::after {
+  transform: rotate(225deg);
+}
+
+.notice-toggle,
+.notice-state {
+  display: none !important;
+}
+
+.notice-detail {
+  padding: 10px 0 0;
+}
+
+.notice-detail[hidden] {
+  display: none;
+}
+
+/* 곡 이름 검색: 지우기 버튼을 검색 필드 내부 X로 배치 */
+.search-row {
+  position: relative;
+  display: block;
+}
+
+.search-row input[type="search"] {
+  padding-right: 50px;
+}
+
+.search-clear-button {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  min-height: 0 !important;
+  padding: 0;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  border: 1px solid rgba(185, 204, 255, 0.18);
+  background: rgba(38, 47, 66, 0.88);
+  color: rgba(235, 242, 255, 0.88);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.search-clear-button:hover {
+  filter: none;
+  background: rgba(62, 78, 110, 0.98);
+  color: #ffffff;
+}
+
+.search-clear-button[hidden] {
+  display: none;
+}
+
+/* 레벨별 검색: 스텝 타입 버튼을 결과 카드 계열 디자인으로 통일 */
+.level-panel .step-type-button {
+  min-height: 44px;
+  border-radius: 16px;
+  border: 1px solid rgba(87, 101, 128, 0.72);
+  background:
+    radial-gradient(circle at top right, rgba(124, 167, 255, 0.07), transparent 34%),
+    linear-gradient(180deg, rgba(25, 32, 47, 0.98), rgba(18, 24, 36, 0.98)) !important;
+  color: var(--text);
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.18),
+    inset 0 0 0 1px rgba(255,255,255,0.03);
+}
+
+.level-panel .step-type-button::after {
+  content: "";
+  position: absolute;
+  inset: auto 10px 8px 10px;
+  height: 3px;
+  border-radius: 999px;
+  opacity: 0.78;
+}
+
+.level-panel .step-type-button.single::after {
+  background: rgba(230, 91, 96, 0.95);
+}
+
+.level-panel .step-type-button.double::after {
+  background: rgba(92, 210, 120, 0.95);
+}
+
+.level-panel .step-type-button.coop::after {
+  background: rgba(240, 204, 74, 0.95);
+}
+
+.level-panel .step-type-button.active {
+  outline: none;
+  transform: none;
+}
+
+.level-panel .step-type-button.single.active {
+  border-color: rgba(230, 91, 96, 0.85);
+  box-shadow:
+    0 0 0 2px rgba(230, 91, 96, 0.16),
+    0 8px 18px rgba(0,0,0,0.22);
+}
+
+.level-panel .step-type-button.double.active {
+  border-color: rgba(92, 210, 120, 0.85);
+  box-shadow:
+    0 0 0 2px rgba(92, 210, 120, 0.16),
+    0 8px 18px rgba(0,0,0,0.22);
+}
+
+.level-panel .step-type-button.coop.active {
+  border-color: rgba(240, 204, 74, 0.85);
+  box-shadow:
+    0 0 0 2px rgba(240, 204, 74, 0.16),
+    0 8px 18px rgba(0,0,0,0.22);
+}
+
+.level-panel .badge-main {
+  color: #f4f7ff;
+  text-shadow: none;
+}
+
+/* 설명 제거 후 메타 행 정리 */
+.level-panel .meta-row,
+.diff-panel .meta-row {
+  justify-content: flex-start;
+}
+
+@media (max-width: 720px) {
+  .notice-panel {
+    padding: 12px 14px;
+  }
+
+  .notice-panel::after {
+    margin-top: -17px;
+  }
+
+  .search-row {
+    display: block !important;
+  }
+
+  .search-row input[type="search"] {
+    padding-right: 46px;
+  }
+
+  .search-clear-button {
+    width: 30px;
+    height: 30px;
+    right: 8px;
+    font-size: 20px;
+  }
+
+  .level-panel .step-type-button {
+    min-height: 40px;
+    border-radius: 14px;
+  }
+
+  .level-panel .step-type-button::after {
+    inset: auto 9px 7px 9px;
+  }
+}

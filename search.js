@@ -1,5 +1,5 @@
 const DATA_URL = "./phoenix2_songs.json";
-console.info("search.js update-12 loaded");
+console.info("search.js update-19 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 const MAX_RESULTS = 60;
 
@@ -182,7 +182,14 @@ function cardTemplate(song) {
   `;
 }
 
+function updateClearButton() {
+  const hasValue = Boolean($input.value);
+  $clear.hidden = !hasValue;
+  $clear.classList.toggle("visible", hasValue);
+}
+
 function render() {
+  updateClearButton();
   const query = $input.value;
   const base = songs;
 
