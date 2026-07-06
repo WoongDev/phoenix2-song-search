@@ -2156,3 +2156,100 @@ button:hover { filter: brightness(1.08); }
     border-radius: 14px;
   }
 }
+
+
+/* update-21: 변경사항 카드 상단 태그/순번 압축 */
+.diff-card .card-head {
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.diff-card .card-head > div:first-child {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.diff-top-tags {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 5px;
+  max-width: 44%;
+}
+
+.diff-top-tags .channel {
+  max-width: none;
+  white-space: nowrap;
+  padding: 4px 9px;
+  font-size: 11px;
+}
+
+.diff-card .new-song-badge,
+.diff-card .removed-song-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 950;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.diff-card .new-song-badge {
+  border: 1px solid rgba(117, 255, 158, 0.82);
+  background: linear-gradient(180deg, rgba(49, 178, 85, 0.96), rgba(24, 104, 52, 0.96));
+  color: #effff5;
+}
+
+.diff-card .removed-song-badge {
+  border: 1px solid rgba(255, 118, 128, 0.68);
+  background: rgba(108, 37, 47, 0.86);
+  color: #ffe3e7;
+}
+
+/* 기존 삭제곡 channel 스타일과 충돌 방지 */
+.diff-card .removed-channel {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .diff-card .card-head {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .diff-top-tags {
+    max-width: 46%;
+    gap: 4px;
+  }
+
+  .diff-top-tags .channel {
+    padding: 3px 7px;
+    font-size: 10px;
+  }
+
+  .diff-card .new-song-badge,
+  .diff-card .removed-song-badge {
+    min-height: 20px;
+    padding: 3px 7px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .diff-top-tags {
+    max-width: 50%;
+  }
+
+  .diff-top-tags .channel {
+    font-size: 9px;
+    padding-inline: 6px;
+  }
+}

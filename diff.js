@@ -1,5 +1,5 @@
 const SONGS_URL = "./phoenix2_songs.json";
-console.info("diff.js update-14 loaded");
+console.info("diff.js update-21 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
@@ -52,6 +52,11 @@ function channelCode(channel) {
 function sequenceNumber(id) {
   const digits = String(id ?? "").replace(/\D/g, "");
   return digits || "-";
+}
+
+function channelSeqLabel(song) {
+  const channelName = CHANNEL_NAMES[song.channel] ?? "Unknown";
+  return `${channelName}:${sequenceNumber(song.id)}`;
 }
 
 function titleForSort(song) {
@@ -169,7 +174,9 @@ function removedCardTemplate(song) {
           <h2 class="title-ko">${escapeHtml(song.titleKo || song.titleEn || "제목 없음")}</h2>
           ${song.titleEn ? `<p class="title-en">${escapeHtml(song.titleEn)}</p>` : ""}
         </div>
-        <div class="channel removed-channel">삭제곡</div>
+        <div class="diff-top-tags">
+          <span class="removed-song-badge">삭제곡</span>
+        </div>
       </div>
 
       <div class="info">
@@ -209,13 +216,14 @@ function changedCardTemplate(change) {
           <h2 class="title-ko">${escapeHtml(song.titleKo || song.titleEn || "제목 없음")}</h2>
           ${song.titleEn ? `<p class="title-en">${escapeHtml(song.titleEn)}</p>` : ""}
         </div>
-        <div class="channel">${channelCode(song.channel)} ${escapeHtml(channelName)}</div>
+        <div class="diff-top-tags">
+          <div class="channel">${escapeHtml(channelSeqLabel(song))}</div>
+        </div>
       </div>
 
       <div class="info">
         <span>Artist: ${escapeHtml(song.artist || "-")}</span>
         <span>BPM: ${escapeHtml(song.bpm || "-")}</span>
-        <span>순번: ${escapeHtml(sequenceNumber(song.id))}</span>
       </div>
 
       ${renderLevelBlock("Single", diffLevelChips(song, change, "single"))}
@@ -237,16 +245,15 @@ function newSongCardTemplate(song) {
           <h2 class="title-ko">${escapeHtml(song.titleKo || song.titleEn || "제목 없음")}</h2>
           ${song.titleEn ? `<p class="title-en">${escapeHtml(song.titleEn)}</p>` : ""}
         </div>
-        <div class="card-badges">
+        <div class="diff-top-tags">
           <span class="new-song-badge">신곡</span>
-          <div class="channel">${channelCode(song.channel)} ${escapeHtml(channelName)}</div>
+          <div class="channel">${escapeHtml(channelSeqLabel(song))}</div>
         </div>
       </div>
 
       <div class="info">
         <span>Artist: ${escapeHtml(song.artist || "-")}</span>
         <span>BPM: ${escapeHtml(song.bpm || "-")}</span>
-        <span>순번: ${escapeHtml(sequenceNumber(song.id))}</span>
       </div>
 
       ${renderLevelBlock("Single", plainLevelChips(song.single, "single"))}
