@@ -43,6 +43,18 @@ function pickLatestNotice(notices) {
     })[0];
 }
 
+function setNoticeExpanded(panel, expanded) {
+  const toggle = panel.querySelector(".notice-toggle");
+  const detail = panel.querySelector(".notice-detail");
+  const state = panel.querySelector(".notice-state");
+
+  panel.classList.toggle("notice-expanded", expanded);
+  toggle?.setAttribute("aria-expanded", String(expanded));
+
+  if (detail) detail.hidden = !expanded;
+  if (state) state.textContent = expanded ? "접기" : "펼치기";
+}
+
 async function loadLatestNotice() {
   const panel = document.querySelector("[data-notice-panel]");
   if (!panel) return;
@@ -58,15 +70,29 @@ async function loadLatestNotice() {
       return;
     }
 
+    const detailId = `notice-detail-${escapeHtml(latest.id ?? "latest")}`;
+
     panel.hidden = false;
+    panel.classList.remove("notice-expanded");
     panel.innerHTML = `
-      <div class="notice-head">
-        <span class="notice-label">공지사항</span>
-        ${latest.date ? `<time class="notice-date" datetime="${escapeHtml(latest.date)}">${formatNoticeDate(latest.date)}</time>` : ""}
+      <button class="notice-toggle" type="button" aria-expanded="false" aria-controls="${detailId}">
+        <span class="notice-summary">
+          <span class="notice-head">
+            <span class="notice-label">공지사항</span>
+            ${latest.date ? `<time class="notice-date" datetime="${escapeHtml(latest.date)}">${formatNoticeDate(latest.date)}</time>` : ""}
+          </span>
+          <strong class="notice-main-title">${escapeHtml(latest.title ?? "공지")}</strong>
+        </span>
+        <span class="notice-state" aria-hidden="true">펼치기</span>
+      </button>
+      <div id="${detailId}" class="notice-detail" hidden>
+        ${getNoticeBodyHtml(latest)}
       </div>
-      <strong class="notice-main-title">${escapeHtml(latest.title ?? "공지")}</strong>
-      ${getNoticeBodyHtml(latest)}
     `;
+
+    panel.querySelector(".notice-toggle")?.addEventListener("click", () => {
+      setNoticeExpanded(panel, !panel.classList.contains("notice-expanded"));
+    });
   } catch (error) {
     console.warn("공지사항을 불러오지 못했습니다.", error);
     panel.hidden = true;
