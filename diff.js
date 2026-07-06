@@ -19,7 +19,9 @@ const STEP_LABELS = {
 
 let songs = [];
 let songMap = new Map();
-let diffData = { removedSongs: [], levelChangedSongs: [] };
+const FALLBACK_NEW_SONG_IDS = ["k001", "k002", "k003", "k004", "o001", "o002", "o003", "o004", "o005", "o006", "o007", "o008", "w001", "w002", "w003", "w004", "w005", "c001", "c002"];
+
+let diffData = { removedSongs: [], levelChangedSongs: [], newSongs: FALLBACK_NEW_SONG_IDS };
 let currentMode = "removed";
 let currentChannel = "all";
 
@@ -222,6 +224,37 @@ function changedCardTemplate(change) {
   `;
 }
 
+
+function newSongCardTemplate(song) {
+  if (!song) return "";
+
+  const channelName = CHANNEL_NAMES[song.channel] ?? "Unknown";
+  return `
+    <article class="card diff-card new-song-card">
+      <div class="card-head">
+        <div>
+          <h2 class="title-ko">${escapeHtml(song.titleKo || song.titleEn || "제목 없음")}</h2>
+          ${song.titleEn ? `<p class="title-en">${escapeHtml(song.titleEn)}</p>` : ""}
+        </div>
+        <div class="card-badges">
+          <span class="new-song-badge">신곡</span>
+          <div class="channel">${channelCode(song.channel)} ${escapeHtml(channelName)}</div>
+        </div>
+      </div>
+
+      <div class="info">
+        <span>Artist: ${escapeHtml(song.artist || "-")}</span>
+        <span>BPM: ${escapeHtml(song.bpm || "-")}</span>
+        <span>순번: ${escapeHtml(sequenceNumber(song.id))}</span>
+      </div>
+
+      ${renderLevelBlock("Single", plainLevelChips(song.single, "single"))}
+      ${renderLevelBlock("Double", plainLevelChips(song.double, "double"))}
+      ${renderLevelBlock("Co-op", plainLevelChips(song.coop, "coop"))}
+    </article>
+  `;
+}
+
 function getChangedItems() {
   return (diffData.levelChangedSongs || [])
     .map((change) => ({ change, song: songMap.get(change.id) }))
@@ -241,9 +274,12 @@ function renderChannelFilter() {
 
   if (currentMode !== "changed") {
     currentChannel = "all";
+    const note = currentMode === "new"
+      ? "신곡은 지정된 PHOENIX 2 ID 기준으로 표시합니다."
+      : "삭제곡은 PHOENIX 2 기준 채널 정보가 없어 전체 목록으로 표시합니다.";
     $channelFilter.innerHTML = `
       <button class="diff-channel-button active" type="button" data-channel="all" aria-pressed="true">전체</button>
-      <span class="diff-channel-note">삭제곡은 PHOENIX 2 기준 채널 정보가 없어 전체 목록으로 표시합니다.</span>
+      <span class="diff-channel-note">${note}</span>
     `;
     $channelFilter.querySelector("button")?.addEventListener("click", () => {
       currentChannel = "all";
@@ -354,8 +390,28 @@ function renderChangedSongs() {
   $results.innerHTML = items.map(changedCardTemplate).join("");
 }
 
+
+function renderNewSongs() {
+  renderChannelFilter();
+
+  const ids = Array.isArray(diffData.newSongs) ? diffData.newSongs : FALLBACK_NEW_SONG_IDS;
+  const items = ids
+    .map((id) => songMap.get(id))
+    .filter(Boolean)
+    .sort(compareSongTitle);
+
+  $count.textContent = `신곡 · ${items.length.toLocaleString("ko-KR")}개`;
+  if (!items.length) {
+    $results.innerHTML = '<div class="empty">표시할 신곡이 없습니다.</div>';
+    return;
+  }
+
+  $results.innerHTML = items.map(newSongCardTemplate).join("");
+}
+
 function render() {
   if (currentMode === "changed") renderChangedSongs();
+  else if (currentMode === "new") renderNewSongs();
   else renderRemovedSongs();
 }
 
@@ -371,6 +427,9 @@ async function init() {
 
     songs = await songsResponse.json();
     diffData = await diffResponse.json();
+    if (!Array.isArray(diffData.newSongs)) {
+      diffData.newSongs = FALLBACK_NEW_SONG_IDS;
+    }
     songMap = new Map(songs.map((song) => [song.id, song]));
 
     render();

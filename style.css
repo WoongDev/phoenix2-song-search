@@ -1079,3 +1079,81 @@ button:hover { filter: brightness(1.08); }
     display: none;
   }
 }
+
+
+/* update-11: 신곡 표시 */
+.card-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.new-song-card {
+  border-color: rgba(105, 236, 145, 0.54) !important;
+  background:
+    radial-gradient(circle at top right, rgba(111, 255, 154, 0.12), transparent 34%),
+    linear-gradient(180deg, rgba(29, 47, 39, 0.96), rgba(19, 28, 26, 0.96)) !important;
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.18),
+    inset 0 0 0 1px rgba(126, 255, 164, 0.05);
+}
+
+.new-song-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(117, 255, 158, 0.68);
+  background: rgba(34, 118, 58, 0.76);
+  color: #dffff0;
+  font-size: 12px;
+  font-weight: 950;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.mini-new-badge {
+  min-height: 18px;
+  padding: 2px 6px;
+  margin-right: 5px;
+  font-size: 10px;
+  vertical-align: 1px;
+}
+
+.diff-mode-buttons {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.diff-mode-button.new.active {
+  border-color: rgba(122, 244, 153, 0.75);
+  background:
+    radial-gradient(circle at top left, rgba(122, 244, 153, 0.24), transparent 42%),
+    linear-gradient(180deg, rgba(27, 76, 43, 0.98), rgba(17, 31, 25, 0.98));
+}
+
+@media (max-width: 720px) {
+  .card-badges {
+    align-items: flex-start;
+  }
+
+  .diff-mode-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .new-song-badge {
+    min-height: 21px;
+    padding: 3px 7px;
+    font-size: 10px;
+  }
+
+  .mini-new-badge {
+    min-height: 16px;
+    padding: 2px 5px;
+    margin-right: 4px;
+    font-size: 9px;
+  }
+}

@@ -1,4 +1,5 @@
 const DATA_URL = "./phoenix2_songs.json";
+const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
   1: "K-Pop",
@@ -25,7 +26,10 @@ const LEVEL_NUMBERS = Array.from({ length: 28 }, (_, index) => index + 1);
 const BONUS_LEVEL = "??";
 const COOP_VALUES = [2, 3, 4, 5];
 
+const FALLBACK_NEW_SONG_IDS = ["k001", "k002", "k003", "k004", "o001", "o002", "o003", "o004", "o005", "o006", "o007", "o008", "w001", "w002", "w003", "w004", "w005", "c001", "c002"];
+
 let songs = [];
+let newSongIds = new Set(FALLBACK_NEW_SONG_IDS);
 let selectedType = "single";
 let selectedLevel = "S1";
 
@@ -144,12 +148,13 @@ function cardTemplate(song) {
   const channelName = CHANNEL_NAMES[song.channel] ?? "Unknown";
   const koTitle = song.titleKo || song.titleEn || "제목 없음";
   const enTitle = song.titleEn && song.titleEn !== koTitle ? song.titleEn : "";
+  const isNewSong = newSongIds.has(song.id);
 
   return `
-    <article class="level-card">
+    <article class="level-card${isNewSong ? " new-song-card" : ""}">
       <div class="level-card-top">
         <span class="channel mini-channel">${channelCode(song.channel)} ${escapeHtml(channelName)}</span>
-        <span class="mini-seq">순번 ${escapeHtml(sequenceNumber(song.id))}</span>
+        <span class="mini-seq">${isNewSong ? '<b class="new-song-badge mini-new-badge">신곡</b>' : ""}순번 ${escapeHtml(sequenceNumber(song.id))}</span>
       </div>
 
       <div class="level-card-title-block">
@@ -198,9 +203,21 @@ function render() {
 
 async function init() {
   try {
-    const response = await fetch(DATA_URL, { cache: "no-store" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    songs = await response.json();
+    const [songsResponse, diffResponse] = await Promise.all([
+      fetch(DATA_URL, { cache: "no-store" }),
+      fetch(DIFF_URL, { cache: "no-store" }).catch(() => null),
+    ]);
+
+    if (!songsResponse.ok) throw new Error(`HTTP ${songsResponse.status}`);
+    songs = await songsResponse.json();
+
+    if (diffResponse && diffResponse.ok) {
+      const diffData = await diffResponse.json();
+      if (Array.isArray(diffData.newSongs)) {
+        newSongIds = new Set(diffData.newSongs);
+      }
+    }
+
     render();
   } catch (error) {
     console.error(error);
