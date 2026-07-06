@@ -1,5 +1,5 @@
 const DATA_URL = "./phoenix2_songs.json";
-console.info("level-search.js update-17 loaded");
+console.info("level-search.js update-18 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
@@ -115,6 +115,39 @@ function indexForSelectedLevel(type, selected) {
   return foundIndex >= 0 ? foundIndex : 0;
 }
 
+function percentForSelectedLevel(type, selected) {
+  const items = levelItemsForType(type);
+  const maxIndex = Math.max(items.length - 1, 1);
+  const index = indexForSelectedLevel(type, selected);
+  return Math.round((index / maxIndex) * 100);
+}
+
+function indexFromPercent(type, percentValue) {
+  const items = levelItemsForType(type);
+  const maxIndex = Math.max(items.length - 1, 0);
+  if (maxIndex <= 0) return 0;
+
+  const percent = Math.min(100, Math.max(0, Number(percentValue) || 0));
+  return Math.round((percent / 100) * maxIndex);
+}
+
+function updateSliderVisual(input) {
+  if (!input) return;
+
+  const index = indexFromPercent(selectedType, input.value);
+  const items = levelItemsForType(selectedType);
+  const item = items[index] ?? items[0];
+  const value = buildLevelValue(selectedType, item);
+  const label = levelLabelForSlider(selectedType, item);
+
+  input.style.setProperty("--slider-progress", `${input.value}%`);
+  input.dataset.level = value;
+
+  const root = input.closest(".range-level-ui");
+  const labelEl = root?.querySelector(".range-value-label");
+  if (labelEl) labelEl.textContent = label;
+}
+
 
 function renderStepButtons() {
   $stepButtons.forEach((button) => {
@@ -130,7 +163,7 @@ function renderLevelButtons() {
   const maxIndex = Math.max(items.length - 1, 0);
   const selectedItem = items[selectedIndex] ?? items[0];
   const selectedLabel = levelLabelForSlider(selectedType, selectedItem);
-  const progress = maxIndex === 0 ? 0 : (selectedIndex / maxIndex) * 100;
+  const progress = percentForSelectedLevel(selectedType, selectedLevel);
   const firstLabel = levelLabelForSlider(selectedType, items[0]);
   const lastLabel = levelLabelForSlider(selectedType, items[maxIndex]);
 
@@ -146,9 +179,10 @@ function renderLevelButtons() {
         class="level-range-input"
         type="range"
         min="0"
-        max="${maxIndex}"
+        max="100"
         step="1"
-        value="${selectedIndex}"
+        value="${progress}"
+        data-level="${escapeHtml(selectedLevel)}"
         aria-label="레벨 선택"
         style="--slider-progress: ${progress}%"
       />
@@ -277,22 +311,18 @@ $stepButtons.forEach((button) => {
 $levelButtons.addEventListener("input", (event) => {
   const input = event.target.closest(".level-range-input");
   if (!input) return;
-
-  const items = levelItemsForType(selectedType);
-  const index = Number(input.value);
-  const item = items[index] ?? items[0];
-  selectedLevel = buildLevelValue(selectedType, item);
-  render();
+  updateSliderVisual(input);
 });
 
 $levelButtons.addEventListener("change", (event) => {
   const input = event.target.closest(".level-range-input");
   if (!input) return;
 
-  const items = levelItemsForType(selectedType);
-  const index = Number(input.value);
-  const item = items[index] ?? items[0];
-  selectedLevel = buildLevelValue(selectedType, item);
+  updateSliderVisual(input);
+  const nextLevel = input.dataset.level;
+  if (!nextLevel || normalizeLevelValue(nextLevel) === normalizeLevelValue(selectedLevel)) return;
+
+  selectedLevel = nextLevel;
   render();
 });
 

@@ -1847,3 +1847,27 @@ button:hover { filter: brightness(1.08); }
     font-size: 12px;
   }
 }
+
+
+/* update-18: 레벨 슬라이더 연속 드래그 보정 */
+.level-range-input {
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.range-value-label {
+  transition: none;
+}
+
+.level-range-input::-webkit-slider-thumb {
+  cursor: grab;
+}
+
+.level-range-input:active::-webkit-slider-thumb {
+  cursor: grabbing;
+  transform: scale(1.04);
+}
+
+.level-range-input:active::-moz-range-thumb {
+  transform: scale(1.04);
+}
