@@ -1449,3 +1449,162 @@ button:hover { filter: brightness(1.08); }
     display: none;
   }
 }
+
+
+/* update-16: 레벨별 검색 선택 영역 compact + swipe UI */
+.level-panel {
+  padding: 18px 20px;
+}
+
+.level-panel .button-control-block + .button-control-block {
+  margin-top: 14px;
+}
+
+.level-panel .control-title {
+  margin-bottom: 8px;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+}
+
+.level-panel .step-button-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.level-panel .step-type-button {
+  width: auto;
+  height: auto;
+  min-height: 42px;
+  padding: 7px 10px;
+  border-radius: 14px;
+  border-width: 1px;
+  box-shadow:
+    inset 0 1px 3px rgba(255,255,255,0.16),
+    inset 0 -6px 10px rgba(0,0,0,0.22),
+    0 6px 12px rgba(0,0,0,0.18);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.42);
+}
+
+.level-panel .step-type-button::before {
+  inset: 5px 8px auto 8px;
+  height: 26%;
+  opacity: 0.45;
+}
+
+.level-panel .step-type-button.active {
+  transform: none;
+  box-shadow:
+    0 0 0 2px rgba(255,255,255,0.16),
+    inset 0 1px 3px rgba(255,255,255,0.20),
+    inset 0 -6px 10px rgba(0,0,0,0.22),
+    0 8px 14px rgba(0,0,0,0.22);
+}
+
+.level-panel .badge-top {
+  margin-top: 0;
+  font-size: 10px;
+  line-height: 1;
+}
+
+.level-panel .badge-main {
+  margin-top: 4px;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.level-button-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 2px 10px;
+  margin-inline: -2px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+
+.level-button-grid.coop-mode {
+  display: flex;
+  grid-template-columns: none;
+}
+
+.level-select-button {
+  flex: 0 0 54px;
+  min-width: 54px;
+  min-height: 42px;
+  border-radius: 14px;
+  scroll-snap-align: start;
+  font-size: 15px;
+}
+
+.level-button-grid.coop-mode .level-select-button {
+  flex-basis: 64px;
+  min-width: 64px;
+}
+
+.level-panel .meta-row {
+  margin-top: 6px;
+}
+
+@media (max-width: 720px) {
+  .level-panel {
+    padding: 14px;
+    border-radius: 18px;
+  }
+
+  .level-panel .button-control-block + .button-control-block {
+    margin-top: 12px;
+  }
+
+  .level-panel .control-title {
+    margin-bottom: 7px;
+    font-size: 14px;
+  }
+
+  .level-panel .step-button-grid {
+    gap: 7px;
+  }
+
+  .level-panel .step-type-button {
+    min-height: 38px;
+    padding: 6px 7px;
+    border-radius: 13px;
+  }
+
+  .level-panel .badge-top {
+    font-size: 9px;
+    letter-spacing: 0.03em;
+  }
+
+  .level-panel .badge-main {
+    margin-top: 3px;
+    font-size: 15px;
+  }
+
+  .level-button-grid {
+    gap: 7px;
+    padding-bottom: 8px;
+  }
+
+  .level-select-button {
+    flex-basis: 48px;
+    min-width: 48px;
+    min-height: 38px;
+    border-radius: 13px;
+    font-size: 14px;
+  }
+
+  .level-button-grid.coop-mode .level-select-button {
+    flex-basis: 58px;
+    min-width: 58px;
+  }
+
+  .level-panel .meta-row {
+    margin-top: 4px;
+    font-size: 12px;
+  }
+}
