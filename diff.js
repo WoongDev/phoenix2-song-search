@@ -1,5 +1,5 @@
 const SONGS_URL = "./phoenix2_songs.json";
-console.info("diff.js update-12 loaded");
+console.info("diff.js update-13 loaded");
 const DIFF_URL = "./phoenix2_diff.json";
 
 const CHANNEL_NAMES = {
@@ -23,7 +23,7 @@ let songMap = new Map();
 const FALLBACK_NEW_SONG_IDS = ["k001", "k002", "k003", "k004", "o001", "o002", "o003", "o004", "o005", "o006", "o007", "o008", "w001", "w002", "w003", "w004", "w005", "c001", "c002"];
 
 let diffData = { removedSongs: [], levelChangedSongs: [], newSongs: FALLBACK_NEW_SONG_IDS };
-let currentMode = "removed";
+let currentMode = "new";
 let currentChannel = "all";
 
 const $buttons = Array.from(document.querySelectorAll(".diff-mode-button"));
@@ -275,33 +275,31 @@ function renderChannelFilter() {
 
   if (currentMode !== "changed") {
     currentChannel = "all";
-    const note = currentMode === "new"
-      ? "신곡은 지정된 PHOENIX 2 ID 기준으로 표시합니다."
-      : "삭제곡은 PHOENIX 2 기준 채널 정보가 없어 전체 목록으로 표시합니다.";
-    $channelFilter.innerHTML = `
-      <button class="diff-channel-button active" type="button" data-channel="all" aria-pressed="true">전체</button>
-      <span class="diff-channel-note">${note}</span>
-    `;
-    $channelFilter.querySelector("button")?.addEventListener("click", () => {
-      currentChannel = "all";
-      render();
-    });
+    $channelFilter.innerHTML = "";
     return;
   }
 
   const counts = getChangedCountByChannel();
-  const total = Array.from(counts.values()).reduce((sum, count) => sum + count, 0);
+  const buttons = Object.entries(CHANNEL_NAMES)
+    .map(([channel, name]) => ({
+      channel,
+      label: `${channelCode(channel)} ${name}`,
+      count: counts.get(Number(channel)) || 0,
+    }))
+    .filter((item) => item.count > 0);
 
-  const buttons = [
-    { channel: "all", label: "전체", count: total },
-    ...Object.entries(CHANNEL_NAMES)
-      .map(([channel, name]) => ({
-        channel,
-        label: `${channelCode(channel)} ${name}`,
-        count: counts.get(Number(channel)) || 0,
-      }))
-      .filter((item) => item.count > 0),
-  ];
+  if (!buttons.length) {
+    currentChannel = "all";
+    $channelFilter.innerHTML = "";
+    return;
+  }
+
+  if (
+    currentChannel === "all" ||
+    !buttons.some((item) => String(item.channel) === String(currentChannel))
+  ) {
+    currentChannel = buttons[0].channel;
+  }
 
   $channelFilter.innerHTML = buttons.map((item) => {
     const active = String(currentChannel) === String(item.channel);
@@ -320,7 +318,7 @@ function renderChannelFilter() {
 
   Array.from($channelFilter.querySelectorAll(".diff-channel-button")).forEach((button) => {
     button.addEventListener("click", () => {
-      currentChannel = button.dataset.channel || "all";
+      currentChannel = button.dataset.channel || buttons[0].channel;
       render();
     });
   });
@@ -328,7 +326,7 @@ function renderChannelFilter() {
 
 function setMode(mode) {
   currentMode = mode;
-  currentChannel = "all";
+  currentChannel = mode === "changed" ? currentChannel : "all";
 
   $buttons.forEach((button) => {
     const active = button.dataset.mode === currentMode;
@@ -379,7 +377,7 @@ function renderChangedSongs() {
   });
 
   const channelText = currentChannel === "all"
-    ? "전체"
+    ? "채널 미선택"
     : `${channelCode(currentChannel)} ${CHANNEL_NAMES[Number(currentChannel)] || "Unknown"}`;
 
   $count.textContent = `변경곡 · ${channelText} · ${items.length.toLocaleString("ko-KR")}개`;

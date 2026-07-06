@@ -1233,3 +1233,16 @@ button:hover { filter: brightness(1.08); }
     font-size: 9px;
   }
 }
+
+
+/* update-13: 변경사항 페이지 문구/순서 정리 */
+.diff-channel-filter:empty {
+  display: none;
+}
+
+.diff-mode-button.new.active {
+  border-color: rgba(122, 244, 153, 0.78);
+  background:
+    radial-gradient(circle at top left, rgba(122, 244, 153, 0.26), transparent 42%),
+    linear-gradient(180deg, rgba(27, 76, 43, 0.98), rgba(17, 31, 25, 0.98));
+}
