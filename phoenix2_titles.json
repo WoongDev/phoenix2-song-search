@@ -1,0 +1,1907 @@
+[
+  {
+    "title": "BEGINNER",
+    "requirement": null,
+    "requirement2": null,
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "EXC FOLLOWER",
+    "requirement": "[EXC 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "EXC ENTHUSIAST",
+    "requirement": "[EXC 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "EXC DEVOTEE",
+    "requirement": "[EXC 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DULKI FOLLOWER",
+    "requirement": "[DULKI 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DULKI ENTHUSIAST",
+    "requirement": "[DULKI 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DULKI DEVOTEE",
+    "requirement": "[DULKI 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "FEFEMZ FOLLOWER",
+    "requirement": "[FEFEMZ 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "FEFEMZ ENTHUSIAST",
+    "requirement": "[FEFEMZ 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "FEFEMZ DEVOTEE",
+    "requirement": "[FEFEMZ 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "CONRAD FOLLOWER",
+    "requirement": "[CONRAD 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "CONRAD ENTHUSIAST",
+    "requirement": "[CONRAD 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "CONRAD DEVOTEE",
+    "requirement": "[CONRAD 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "NIMGO FOLLOWER",
+    "requirement": "[NIMGO 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "NIMGO ENTHUSIAST",
+    "requirement": "[NIMGO 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "NIMGO DEVOTEE",
+    "requirement": "[NIMGO 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SUNNY FOLLOWER",
+    "requirement": "[SUNNY 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SUNNY ENTHUSIAST",
+    "requirement": "[SUNNY 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SUNNY DEVOTEE",
+    "requirement": "[SUNNY 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SPHAM FOLLOWER",
+    "requirement": "[SPHAM 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SPHAM ENTHUSIAST",
+    "requirement": "[SPHAM 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SPHAM DEVOTEE",
+    "requirement": "[SPHAM 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "JUNARE FOLLOWER",
+    "requirement": "[JUNARE 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "JUNARE ENTHUSIAST",
+    "requirement": "[JUNARE 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "JUNARE DEVOTEE",
+    "requirement": "[JUNARE 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "GGWANG FOLLOWER",
+    "requirement": "[GGWANG 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "GGWANG ENTHUSIAST",
+    "requirement": "[GGWANG 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "GGWANG DEVOTEE",
+    "requirement": "[GGWANG 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DIESEL FOLLOWER",
+    "requirement": "[DIESEL 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DIESEL ENTHUSIAST",
+    "requirement": "[DIESEL 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DIESEL DEVOTEE",
+    "requirement": "[DIESEL 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "REFOS FOLLOWER",
+    "requirement": "[REFOS 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "REFOS ENTHUSIAST",
+    "requirement": "[REFOS 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "REFOS DEVOTEE",
+    "requirement": "[REFOS 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "ABYSS FOLLOWER",
+    "requirement": "[ABYSS 채보]",
+    "requirement2": "100회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "ABYSS ENTHUSIAST",
+    "requirement": "[ABYSS 채보]",
+    "requirement2": "500회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "ABYSS DEVOTEE",
+    "requirement": "[ABYSS 채보]",
+    "requirement2": "1000회 플레이",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "GOLD MEMBER",
+    "requirement": "[플레이 카운트]",
+    "requirement2": "100 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "PLATINUM MEMBER",
+    "requirement": "[플레이 카운트]",
+    "requirement2": "500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DIAMOND MEMBER",
+    "requirement": "[플레이 카운트]",
+    "requirement2": "1000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "VIP MEMBER",
+    "requirement": "[플레이 카운트]",
+    "requirement2": "3000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "VVIP MEMBER",
+    "requirement": "[플레이 카운트]",
+    "requirement2": "5000 이상",
+    "song": null,
+"level":null,
+,
+  },
+  {
+    "title": "THE BLACK",
+    "requirement": "[플레이 카운트]",
+    "requirement2": "10000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DOGE MAJOR STOCKHOLDER",
+    "requirement": "[왈츠 오브 도지 D20]",
+    "requirement2": "맥스콤보 888로 클리어",
+    "song": "o114",
+    "level":"D20"
+  },
+  {
+    "title": "B.P.M FOLLOWER",
+    "requirement": "[베토벤 바이러스 D18]",
+    "requirement2": "927퍼펙트 / 1그레이트 / 2미스 / 747맥스콤보로 클리어",
+    "song": "o314",
+    "level":"D18"
+  },
+  {
+    "title": "PUMP IS A SENSE",
+    "requirement": "[러브 이즈 어 데인저 존 D21]",
+    "requirement2": "SSS+ 이상",
+    "song": "o290",
+    "level":"D21"
+  },
+  {
+    "title": "NO SKILLS NO PUMP",
+    "requirement": "[월광 D22]",
+    "requirement2": "SSS+ 이상",
+    "song": "o264",
+    "level": "D22"
+  },
+  {
+    "title": "HUMAN METRONOME",
+    "requirement": "[여래아 S1]",
+    "requirement2": "180,000점 이하로 클리어",
+    "song": "o198",
+    "level": "S1"
+  },
+  {
+    "title": "PERFECT BREAKER",
+    "requirement": "[가고일 - FULL SONG - S21]",
+    "requirement2": "444,444점 이하로 클리어",
+    "song": "f015",
+    "level": "S21"
+  },
+  {
+    "title": "CHEATER",
+    "requirement": "[Lv.27 over]",
+    "requirement2": "SUPERB GAME 이상으로 클리어",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "LOVERS",
+    "requirement": "[CO-OP 플레이카운트]",
+    "requirement2": "100 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "LOVERS",
+    "requirement": "[CO-OP 플레이카운트]",
+    "requirement2": "1000 이상",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "¿",
+    "requirement": "[CO-OP 플레이카운트]",
+    "requirement2": "5000 이상",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "GOD OF CONTROL",
+    "requirement": "[가고일 - FULL SONG - S21]",
+    "requirement2": "미스 160개 이상으로 클리어",
+    "song": "f015",
+    "level": "S21"
+  },
+  {
+    "title": "GRAND DADDY",
+    "requirement": "[빅 대디 S21]",
+    "requirement2": "AV999로 클리어",
+    "song": "w040",
+    "level":"S21"
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.1",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "5000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.2",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "6000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.3",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "7000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.4",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "8000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.5",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "9000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.6",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "10000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.7",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "11000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.8",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "12000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.9",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "13000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] INTERMEDIATE LV.10",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "14000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.1",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "15000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.2",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "15250 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.3",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "15500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.4",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "15750 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.5",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "16000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.6",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "16250 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.7",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "16500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.8",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "16750 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.9",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "17000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] ADVANCED LV.10",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "17250 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.1",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "17500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.2",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "17700 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.3",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "17900 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.4",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18100 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.5",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18300 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.6",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.7",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18600 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.8",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18700 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.9",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18800 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[S] EXPERT LV.10",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "18900 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "SINGLE MASTER",
+    "requirement": "싱글 펌빌리티",
+    "requirement2": "19000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.1",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "5000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.2",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "6000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.3",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "7000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.4",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "8000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.5",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "9000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.6",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "10000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.7",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "11000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.8",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "12000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.9",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "13000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] INTERMEDIATE LV.10",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "14000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.1",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "15000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.2",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "15300 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.3",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "15600 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.4",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "15900 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.5",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "16200 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.6",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "16500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.7",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "16800 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.8",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "17100 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.9",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "17400 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] ADVANCED LV.10",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "17700 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.1",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "18000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.2",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "18200 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.3",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "18400 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.4",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "18600 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.5",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "18800 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.6",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "19000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.7",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "19100 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.8",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "19200 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.9",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "19300 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[D] EXPERT LV.10",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "19400 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "DOUBLE MASTER",
+    "requirement": "더블 펌빌리티",
+    "requirement2": "19500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "?",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "10000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "??",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "12500 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "???",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "15000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "????",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "16000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "?????",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "17000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "??????",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "18000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "???????",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "19000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "????????",
+    "requirement": "토탈 펌빌리티",
+    "requirement2": "20000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[TWIST S] LV.1",
+    "requirement": "[스콜피온 킹 S15]",
+    "requirement2": "SSS 이상",
+    "song": "o174",
+    "level": "S15"
+  },
+  {
+    "title": "[TWIST S] LV.2",
+    "requirement": "[스트리트 쇼다운 S16]",
+    "requirement2": "SSS 이상",
+    "song": "o295",
+    "level": "S16"
+  },
+  {
+    "title": "[TWIST S] LV.3",
+    "requirement": "[유 갓 미 락킹 S17]",
+    "requirement2": "SSS 이상",
+    "song": "o193",
+    "level": "S17"
+  },
+  {
+    "title": "[TWIST S] LV.4",
+    "requirement": "[무혼 2 S18]",
+    "requirement2": "SSS 이상",
+    "song": "o273",
+    "level": "S18"
+  },
+  {
+    "title": "[TWIST S] LV.5",
+    "requirement": "[유 갓 투 노우 S19]",
+    "requirement2": "SSS 이상",
+    "song": "o218",
+    "level": "S19"
+  },
+  {
+    "title": "[TWIST S] LV.6",
+    "requirement": "[캐논 디 S20]",
+    "requirement2": "SSS 이상",
+    "song": "o274",
+    "level": "S20"
+  },
+  {
+    "title": "[TWIST S] LV.7",
+    "requirement": "[러브 이즈 어 데인저 존 (Cranky 믹스) S21]",
+    "requirement2": "SSS 이상",
+    "song": "o187",
+    "level": "S21"
+  },
+  {
+    "title": "[TWIST S] LV.8",
+    "requirement": "[결투 S21]",
+    "requirement2": "SSS 이상",
+    "song": "o034",
+    "level": "S21"
+  },
+  {
+    "title": "[TWIST S] LV.9",
+    "requirement": "[러브 이즈 어 데인저 존 pt.2 S22]",
+    "requirement2": "SSS 이상",
+    "song": "o266",
+    "level": "S22"
+  },
+  {
+    "title": "[TWIST S] LV.10",
+    "requirement": "[우라늄 S22]",
+    "requirement2": "SSS 이상",
+    "song": "c011",
+    "level": "S22"
+  },
+  {
+    "title": "[TWIST S] EXPERT",
+    "requirement": "[TWIST S] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[TWIST D] LV.1",
+    "requirement": "[레드라인 D16]",
+    "requirement2": "SSS 이상",
+    "song": "c043",
+    "level": "D16"
+  },
+  {
+    "title": "[TWIST D] LV.2",
+    "requirement": "[미스터 라푸스 D17]",
+    "requirement2": "SSS 이상",
+    "song": "o319",
+    "level": "D17"
+  },
+  {
+    "title": "[TWIST D] LV.3",
+    "requirement": "[디그니티 D17]",
+    "requirement2": "SSS 이상",
+    "song": "k015",
+    "level": "D17"
+  },
+  {
+    "title": "[TWIST D] LV.4",
+    "requirement": "[파이널 오디션 2 D18]",
+    "requirement2": "SSS 이상",
+    "song": "o320",
+    "level": "D18"
+  },
+  {
+    "title": "[TWIST D] LV.5",
+    "requirement": "[파이널 오디션 D19]",
+    "requirement2": "SSS 이상",
+    "song": "o331",
+    "level": "D19"
+  },
+  {
+    "title": "[TWIST D] LV.6",
+    "requirement": "[위치닥터 #1 D20]",
+    "requirement2": "SSS 이상",
+    "song": "o253",
+    "level": "D20"
+  },
+  {
+    "title": "[TWIST D] LV.7",
+    "requirement": "[러브 이즈 어 데인저 존 D21]",
+    "requirement2": "SSS 이상",
+    "song": "o290",
+    "level": "D21"
+  },
+  {
+    "title": "[TWIST D] LV.8",
+    "requirement": "[슈퍼 판타지 D22]",
+    "requirement2": "SSS 이상",
+    "song": "o164",
+    "level": "D22"
+  },
+  {
+    "title": "[TWIST D] LV.9",
+    "requirement": "[러브 이즈 어 데인저 존 (Cranky 믹스) D23]",
+    "requirement2": "SSS 이상",
+    "song": "o187",
+    "level": "D23"
+  },
+  {
+    "title": "[TWIST D] LV.10",
+    "requirement": "[러브 이즈 어 데인저 존 pt.2 D24]",
+    "requirement2": "SSS 이상",
+    "song": "o266",
+    "level": "D24"
+  },
+  {
+    "title": "[TWIST D] EXPERT",
+    "requirement": "[TWIST D] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[RUN S] LV.1",
+    "requirement": "[스위트로닉 S15]",
+    "requirement2": "SSS 이상",
+    "song": "o074",
+    "level": "S15"
+  },
+  {
+    "title": "[RUN S] LV.2",
+    "requirement": "[슈퍼 판타지 S16]",
+    "requirement2": "SSS 이상",
+    "song": "o164",
+    "level": "S16"
+  },
+  {
+    "title": "[RUN S] LV.3",
+    "requirement": "[파반느 S17]",
+    "requirement2": "SSS 이상",
+    "song": "o211",
+    "level": "S17"
+  },
+  {
+    "title": "[RUN S] LV.4",
+    "requirement": "[고딕 레조넌스 S18]",
+    "requirement2": "SSS 이상",
+    "song": "c039",
+    "level": "S18"
+  },
+  {
+    "title": "[RUN S] LV.5",
+    "requirement": "[비 S19]",
+    "requirement2": "SSS 이상",
+    "song": "o282",
+    "level": "S19"
+  },
+  {
+    "title": "[RUN S] LV.6",
+    "requirement": "[쥬핀 - SHORT CUT - S20]",
+    "requirement2": "SSS 이상",
+    "song": "s003",
+    "level": "S20"
+  },
+  {
+    "title": "[RUN S] LV.7",
+    "requirement": "[호랑풍류가 S21]",
+    "requirement2": "SSS 이상",
+    "song": "w055",
+    "level": "S21"
+  },
+  {
+    "title": "[RUN S] LV.8",
+    "requirement": "[컨플릭트 S22]",
+    "requirement2": "SSS 이상",
+    "song": "w068",
+    "level": "S22"
+  },
+  {
+    "title": "[RUN S] LV.9",
+    "requirement": "[가고일 - FULL SONG - S23]",
+    "requirement2": "SSS 이상",
+    "song": "f015",
+    "level": "S23"
+  },
+  {
+    "title": "[RUN S] LV.10",
+    "requirement": "[파이널 오디션 에피소드 2-X S24]",
+    "requirement2": "SSS 이상",
+    "song": "o241",
+    "level": "S24"
+  },
+  {
+    "title": "[RUN S] EXPERT",
+    "requirement": "[RUN S] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[RUN D] LV.1",
+    "requirement": "[파이널 오디션 D17]",
+    "requirement2": "SSS 이상",
+    "song": "o331",
+    "level": "D17"
+  },
+  {
+    "title": "[RUN D] LV.2",
+    "requirement": "[요그 소토스 D18]",
+    "requirement2": "SSS 이상",
+    "song": "o150",
+    "level": "D18"
+  },
+  {
+    "title": "[RUN D] LV.3",
+    "requirement": "[HTTP D20]",
+    "requirement2": "SSS 이상",
+    "song": "o138",
+    "level": "D20"
+  },
+  {
+    "title": "[RUN D] LV.4",
+    "requirement": "[비 D20]",
+    "requirement2": "SSS 이상",
+    "song": "o282",
+    "level": "D20"
+  },
+  {
+    "title": "[RUN D] LV.5",
+    "requirement": "[컨플릭트 D21]",
+    "requirement2": "SSS 이상",
+    "song": "w068",
+    "level": "D21"
+  },
+  {
+    "title": "[RUN D] LV.6",
+    "requirement": "[사라반드 D21]",
+    "requirement2": "SSS 이상",
+    "song": "o128",
+    "level": "D21"
+  },
+  {
+    "title": "[RUN D] LV.7",
+    "requirement": "[데스티네이션 - SHORT CUT - D22]",
+    "requirement2": "SSS 이상",
+    "song": "s054",
+    "level": "D22"
+  },
+  {
+    "title": "[RUN D] LV.8",
+    "requirement": "[가고일 - FULL SONG - D22]",
+    "requirement2": "SSS 이상",
+    "song": "f015",
+    "level": "D22"
+  },
+  {
+    "title": "[RUN D] LV.9",
+    "requirement": "[바로크 바이러스 - FULL SONG - D23]",
+    "requirement2": "SSS 이상",
+    "song": "f014",
+    "level": "D23"
+  },
+  {
+    "title": "[RUN D] LV.10",
+    "requirement": "[캐논 디 - FULL SONG - D24]",
+    "requirement2": "SSS 이상",
+    "song": "f011",
+    "level": "D24"
+  },
+  {
+    "title": "[RUN D] EXPERT",
+    "requirement": "[RUN D] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[DRILL] LV.1",
+    "requirement": "[헬파이어 S15]",
+    "requirement2": "SSS 이상",
+    "song": "o118",
+    "level": "S15"
+  },
+  {
+    "title": "[DRILL] LV.2",
+    "requirement": "[부크 S16]",
+    "requirement2": "SSS 이상",
+    "song": "o305",
+    "level": "S16"
+  },
+  {
+    "title": "[DRILL] LV.3",
+    "requirement": "[건 락 S17]",
+    "requirement2": "SSS 이상",
+    "song": "o258",
+    "level": "S17"
+  },
+  {
+    "title": "[DRILL] LV.4",
+    "requirement": "[월광 S18]",
+    "requirement2": "SSS 이상",
+    "song": "o264",
+    "level": "S18"
+  },
+  {
+    "title": "[DRILL] LV.5",
+    "requirement": "[진공 S19]",
+    "requirement2": "SSS 이상",
+    "song": "o220",
+    "level": "S19"
+  },
+  {
+    "title": "[DRILL] LV.6",
+    "requirement": "[기타 맨 S20]",
+    "requirement2": "SSS 이상",
+    "song": "o250",
+    "level": "S20"
+  },
+  {
+    "title": "[DRILL] LV.7",
+    "requirement": "[위엑닥바 S21]",
+    "requirement2": "SSS 이상",
+    "song": "r028",
+    "level": "S21"
+  },
+  {
+    "title": "[DRILL] LV.8",
+    "requirement": "[오버블로우 S21]",
+    "requirement2": "SSS 이상",
+    "song": "o205",
+    "level": "S21"
+  },
+  {
+    "title": "[DRILL] LV.9",
+    "requirement": "[소서리스 엘리제 S22]",
+    "requirement2": "SSS 이상",
+    "song": "o216",
+    "level": "S22"
+  },
+  {
+    "title": "[DRILL] LV.10",
+    "requirement": "[사월 - SHORT CUT - S23]",
+    "requirement2": "SSS 이상",
+    "song": "s061",
+    "level": "S23"
+  },
+  {
+    "title": "[DRILL] EXPERT",
+    "requirement": "[DRILL] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[GIMMICK] LV.1",
+    "requirement": "[스테이저 S17]",
+    "requirement2": "SSS 이상",
+    "song": "w030",
+    "level": "S17"
+  },
+  {
+    "title": "[GIMMICK] LV.2",
+    "requirement": "[미운 오리 새끼 S17]",
+    "requirement2": "SSS 이상",
+    "song": "o260",
+    "level": "S17"
+  },
+  {
+    "title": "[GIMMICK] LV.3",
+    "requirement": "[락 더 하우스 - SHORT CUT - S18]",
+    "requirement2": "SSS 이상",
+    "song": "s056",
+    "level": "S18"
+  },
+  {
+    "title": "[GIMMICK] LV.4",
+    "requirement": "[컴 투 미 S18]",
+    "requirement2": "SSS 이상",
+    "song": "o286",
+    "level": "S18"
+  },
+  {
+    "title": "[GIMMICK] LV.5",
+    "requirement": "[미스 에스 스토리 S19]",
+    "requirement2": "SSS 이상",
+    "song": "o302",
+    "level": "S19"
+  },
+  {
+    "title": "[GIMMICK] LV.6",
+    "requirement": "[꺼림칙한 S19]",
+    "requirement2": "SSS 이상",
+    "song": "w082",
+    "level": "S19"
+  },
+  {
+    "title": "[GIMMICK] LV.7",
+    "requirement": "[8 6 S20]",
+    "requirement2": "SSS 이상",
+    "song": "w062",
+    "level": "S20"
+  },
+  {
+    "title": "[GIMMICK] LV.8",
+    "requirement": "[테일즈 오브 펌프니아 S20]",
+    "requirement2": "SSS 이상",
+    "song": "o097",
+    "level": "S20"
+  },
+  {
+    "title": "[GIMMICK] LV.9",
+    "requirement": "[카오스 어게인 S21]",
+    "requirement2": "SSS 이상",
+    "song": "o057",
+    "level": "S21"
+  },
+  {
+    "title": "[GIMMICK] LV.10",
+    "requirement": "[에브리바디 갓 투 노우 S21]",
+    "requirement2": "SSS 이상",
+    "song": "r015",
+    "level": "S21"
+  },
+  {
+    "title": "[GIMMICK] EXPERT",
+    "requirement": "[GIMMICK] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[SLOW] LV.1",
+    "requirement": "[여래아 S13]",
+    "requirement2": "SSS 이상",
+    "song": "o198",
+    "level": "S13"
+  },
+  {
+    "title": "[SLOW] LV.2",
+    "requirement": "[트위스트 오브 페이트 S19]",
+    "requirement2": "SSS 이상",
+    "song": "o137",
+    "level": "S19"
+  },
+  {
+    "title": "[SLOW] LV.3",
+    "requirement": "[월광 S20]",
+    "requirement2": "SSS 이상",
+    "song": "o264",
+    "level": "S20"
+  },
+  {
+    "title": "[SLOW] LV.4",
+    "requirement": "[야근 S20]",
+    "requirement2": "SSS 이상",
+    "song": "o210",
+    "level": "S20"
+  },
+  {
+    "title": "[SLOW] LV.5",
+    "requirement": "[까랴위사따 S21]",
+    "requirement2": "SSS 이상",
+    "song": "w095",
+    "level": "S21"
+  },
+  {
+    "title": "[SLOW] LV.6",
+    "requirement": "[테이크 아웃 S21]",
+    "requirement2": "SSS 이상",
+    "song": "o203",
+    "level": "S21"
+  },
+  {
+    "title": "[SLOW] LV.7",
+    "requirement": "[트위스트 오브 페이트 D21]",
+    "requirement2": "SSS 이상",
+    "song": "o137",
+    "level": "D21"
+  },
+  {
+    "title": "[SLOW] LV.8",
+    "requirement": "[월광 D22]",
+    "requirement2": "SSS 이상",
+    "song": "o264",
+    "level": "D22"
+  },
+  {
+    "title": "[SLOW] LV.9",
+    "requirement": "[테이크 아웃 D23]",
+    "requirement2": "SSS 이상",
+    "song": "o203",
+    "level": "D23"
+  },
+  {
+    "title": "[SLOW] LV.10",
+    "requirement": "[반야-P 기타 리믹스 S23]",
+    "requirement2": "SSS 이상",
+    "song": "r026",
+    "level": "S23"
+  },
+  {
+    "title": "[SLOW] EXPERT",
+    "requirement": "[SLOW] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[HALF] LV.1",
+    "requirement": "[모페모페 D17]",
+    "requirement2": "SSS 이상",
+    "song": "w076",
+    "level": "D17"
+  },
+  {
+    "title": "[HALF] LV.2",
+    "requirement": "[버터플라이 D17]",
+    "requirement2": "SSS 이상",
+    "song": "o204",
+    "level": "D17"
+  },
+  {
+    "title": "[HALF] LV.3",
+    "requirement": "[슈브 니구라스 D18]",
+    "requirement2": "SSS 이상",
+    "song": "s023",
+    "level": "D18"
+  },
+  {
+    "title": "[HALF] LV.4",
+    "requirement": "[슈퍼 판타지 D19]",
+    "requirement2": "SSS 이상",
+    "song": "o164",
+    "level": "D19"
+  },
+  {
+    "title": "[HALF] LV.5",
+    "requirement": "[팬텀 -인터메조- D20]",
+    "requirement2": "SSS 이상",
+    "song": "o228",
+    "level": "D20"
+  },
+  {
+    "title": "[HALF] LV.6",
+    "requirement": "[팬텀 D20]",
+    "requirement2": "SSS 이상",
+    "song": "o267",
+    "level": "D20"
+  },
+  {
+    "title": "[HALF] LV.7",
+    "requirement": "[우츠시요 노 카제 D21]",
+    "requirement2": "SSS 이상",
+    "song": "o135",
+    "level": "D21"
+  },
+  {
+    "title": "[HALF] LV.8",
+    "requirement": "[레드라인 D22]",
+    "requirement2": "SSS 이상",
+    "song": "c043",
+    "level": "D22"
+  },
+  {
+    "title": "[HALF] LV.9",
+    "requirement": "[러브 이즈 어 데인저 존 2 Try To B.P.M D23]",
+    "requirement2": "SSS 이상",
+    "song": "r031",
+    "level": "D23"
+  },
+  {
+    "title": "[HALF] LV.10",
+    "requirement": "[임프린팅 D24]",
+    "requirement2": "SSS 이상",
+    "song": "w100",
+    "level": "D24"
+  },
+  {
+    "title": "[HALF] EXPERT",
+    "requirement": "[HALF] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "[BRACKET] LV.1",
+    "requirement": "[알레그로 퓨리오소 D20]",
+    "requirement2": "SSS 이상",
+    "song": "o133",
+    "level": "D20"
+  },
+  {
+    "title": "[BRACKET] LV.2",
+    "requirement": "[매드 사이언스 S20]",
+    "requirement2": "SSS 이상",
+    "song": "o159",
+    "level": "S20"
+  },
+  {
+    "title": "[BRACKET] LV.3",
+    "requirement": "[팝 시퀀스 S21]",
+    "requirement2": "SSS 이상",
+    "song": "w058",
+    "level": "S21"
+  },
+  {
+    "title": "[BRACKET] LV.4",
+    "requirement": "[메테오 사이언스 S21]",
+    "requirement2": "SSS 이상",
+    "song": "r005",
+    "level": "S21"
+  },
+  {
+    "title": "[BRACKET] LV.5",
+    "requirement": "[팔랑크스 S22]",
+    "requirement2": "SSS 이상",
+    "song": "w071",
+    "level": "S22"
+  },
+  {
+    "title": "[BRACKET] LV.6",
+    "requirement": "[메테오 사이언스 D22]",
+    "requirement2": "SSS 이상",
+    "song": "r005",
+    "level": "D22"
+  },
+  {
+    "title": "[BRACKET] LV.7",
+    "requirement": "[왓 해픈드 D23]",
+    "requirement2": "SSS 이상",
+    "song": "w122",
+    "level": "D23"
+  },
+  {
+    "title": "[BRACKET] LV.8",
+    "requirement": "[스콜피온킹 D23]",
+    "requirement2": "SSS 이상",
+    "song": "o174",
+    "level": "D23"
+  },
+  {
+    "title": "[BRACKET] LV.9",
+    "requirement": "[팔랑크스 D24]",
+    "requirement2": "SSS 이상",
+    "song": "w071",
+    "level": "D24"
+  },
+  {
+    "title": "[BRACKET] LV.10",
+    "requirement": "[힘 오브 골든 글로리 - SHORT CUT - D24]",
+    "requirement2": "SSS 이상",
+    "song": "s006",
+    "level": "D24"
+  },
+  {
+    "title": "[BRACKET] EXPERT",
+    "requirement": "[BRACKET] 칭호",
+    "requirement2": "10개 획득",
+    "song": null,
+    "level":null
+  },
+  {
+    "title": "SPECIALIST",
+    "requirement": "모든 스킬 칭호",
+    "requirement2": "전부 획득",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.1",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "1000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.2",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "2000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.3",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "3000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.4",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "4000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.5",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "5000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.6",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "6000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.7",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "7000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.8",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "8000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.9",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "9000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] LV.10",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "10000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] ADVANCED",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "12000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] EXPERT",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "14000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[CO-OP] MASTER",
+    "requirement": "[CO-OP Rating]",
+    "requirement2": "16000 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[THE 1ST] BOSS BREAKER",
+    "requirement": "[또다른 진심 S6]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "k017",
+    "level": "S8"
+  },
+  {
+    "title": "[THE 2ND] BOSS BREAKER",
+    "requirement": "[엑스트라바간자 S11]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o332",
+    "level": "S11"
+  },
+  {
+    "title": "[THE O.B.G] BOSS BREAKER",
+    "requirement": "[터키 행진곡 S12]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o322",
+    "level": "S12"
+  },
+  {
+    "title": "[THE O.B.G SE] BOSS BREAKER",
+    "requirement": "[미스터 라푸스 S15]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o319",
+    "level": "S15"
+  },
+  {
+    "title": "[PERFECT COLLECTION] BOSS BREAKER",
+    "requirement": "[슬램 S18]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "k016",
+    "level": "S18"
+  },
+  {
+    "title": "[EXTRA] BOSS BREAKER",
+    "requirement": "[라젠스키 캉캉 D18]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o308",
+    "level": "D18"
+  },
+  {
+    "title": "[THE REBIRTH] BOSS BREAKER",
+    "requirement": "[러브 이즈 어 데인저 존 S17]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o290",
+    "level": "S17"
+  },
+  {
+    "title": "[THE PREX3] BOSS BREAKER",
+    "requirement": "[비 S17]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o282",
+    "level": "S17"
+  },
+  {
+    "title": "[EXCEED] SINGLE BOSS BREAKER",
+    "requirement": "[디그니티 S21]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "k015",
+    "level": "S21"
+  },
+  {
+    "title": "[EXCEED] DOUBLE BOSS BREAKER",
+    "requirement": "[디그니티 D25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "k015",
+    "level": "D25"
+  },
+  {
+    "title": "[EXCEED2] SINGLE BOSS BREAKER",
+    "requirement": "[캐논 디 S20]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o274",
+    "level": "S20"
+  },
+  {
+    "title": "[EXCEED2] DOUBLE BOSS BREAKER",
+    "requirement": "[캐논 디 D23]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o274",
+    "level": "D23"
+  },
+  {
+    "title": "[ZERO] SINGLE BOSS BREAKER",
+    "requirement": "[러브 이즈 어 데인저 존 pt.2 S22]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o266",
+    "level": "S22"
+  },
+  {
+    "title": "[ZERO] DOUBLE BOSS BREAKER",
+    "requirement": "[러브 이즈 어 데인저 존 pt.2 D24]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o266",
+    "level": "D24"
+  },
+  {
+    "title": "[NX] SINGLE BOSS BREAKER",
+    "requirement": "[비메라 S24]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r029",
+    "level": "S24"
+  },
+  {
+    "title": "[NX] DOUBLE BOSS BREAKER",
+    "requirement": "[비메라 D26]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r029",
+    "level": "D26"
+  },
+  {
+    "title": "[NX2] SINGLE BOSS BREAKER",
+    "requirement": "[반야-P 기타 리믹스 S23]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r030",
+    "level": "S23"
+  },
+  {
+    "title": "[NX2] DOUBLE BOSS BREAKER",
+    "requirement": "[반야-P 기타 리믹스 D25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r030",
+    "level": "D25"
+  },
+  {
+    "title": "[NXA] SINGLE BOSS BREAKER",
+    "requirement": "[파이널 오디션 에피소드 2-X S24]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o241",
+    "level": "S24"
+  },
+  {
+    "title": "[NXA] DOUBLE BOSS BREAKER",
+    "requirement": "[파이널 오디션 에피소드 2-X D24]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o241",
+    "level": "D24"
+  },
+  {
+    "title": "[FIESTA] SINGLE BOSS BREAKER",
+    "requirement": "[진공 S23]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o220",
+    "level": "S23"
+  },
+  {
+    "title": "[FIESTA] DOUBLE BOSS BREAKER",
+    "requirement": "[진공 D25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o220",
+    "level": "D25"
+  },
+  {
+    "title": "[FIESTA EX] SINGLE BOSS BREAKER",
+    "requirement": "[진공 청소기 S25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": null,
+"level":null
+  },
+  {
+    "title": "[FIESTA EX] DOUBLE BOSS BREAKER",
+    "requirement": "[진공 청소기 D26]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r014",
+    "level": "D26"
+  },
+  {
+    "title": "[FIESTA2] SINGLE BOSS BREAKER",
+    "requirement": "[이그니스 패터스 S22]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o186",
+    "level": "S22"
+  },
+  {
+    "title": "[FIESTA2] DOUBLE BOSS BREAKER",
+    "requirement": "[이그니스 패터스 D25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o186",
+    "level": "D25"
+  },
+  {
+    "title": "[PRIME] SINGLE BOSS BREAKER",
+    "requirement": "[패러독스 S26]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r012",
+    "level":"S26"
+  },
+  {
+    "title": "[PRIME] DOUBLE BOSS BREAKER",
+    "requirement": "[패러독스 D28]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r012",
+    "level": "D28"
+  },
+  {
+    "title": "[PRIME2] SINGLE BOSS BREAKER",
+    "requirement": "[슈브 소토스 S25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r008",
+    "level": "S25"
+  },
+  {
+    "title": "[PRIME2] DOUBLE BOSS BREAKER",
+    "requirement": "[슈브 소토스 D27]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r008",
+    "level": "D27"
+  },
+  {
+    "title": "[XX] SINGLE BOSS BREAKER",
+    "requirement": "[에러코드: 0 S25]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "r004",
+    "level": "S25"
+  },
+  {
+    "title": "[XX] DOUBLE BOSS BREAKER",
+    "requirement": "[1949 D28]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o077",
+    "level": "D28"
+  },
+  {
+    "title": "[PHOENIX] SINGLE BOSS BREAKER",
+    "requirement": "[1948 S26]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o077",
+    "level": "S26"
+  },
+  {
+    "title": "[PHOENIX] DOUBLE BOSS BREAKER",
+    "requirement": "[1948 D??]",
+    "requirement2": "ROUGH GAME 이상",
+    "song": "o033",
+    "level": "D??"
+  }
+]
