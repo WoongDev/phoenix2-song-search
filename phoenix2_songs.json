@@ -404,9 +404,88 @@
     ]
   },
   {
+    "id": "k018",
+    "channel": 1,
+    "titleKo": "더 스트레인저",
+    "titleEn": "The Stranger",
+    "artist": "ONF",
+    "bpm": "116",
+    "single": [
+      "S2",
+      "S4",
+      "S6",
+      "S9",
+      "S15",
+      "S18",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D10",
+      "D16",
+      "D19",
+      "D22",
+      "D25"
+    ],
+    "coop": [
+      2
+    ]
+  },
+  {
+    "id": "k019",
+    "channel": 1,
+    "titleKo": "콜 미 백",
+    "titleEn": "Call Me Back",
+    "artist": "TNX",
+    "bpm": "128",
+    "single": [
+      "S1",
+      "S3",
+      "S5",
+      "S8",
+      "S14",
+      "S16",
+      "S20"
+    ],
+    "double": [
+      "D6",
+      "D15",
+      "D18",
+      "D22"
+    ],
+    "coop": [
+      2
+    ]
+  },
+  {
+    "id": "k020",
+    "channel": 1,
+    "titleKo": "다이 어나더 데이",
+    "titleEn": "Die Another Day",
+    "artist": "TNX",
+    "bpm": "98",
+    "single": [
+      "S3",
+      "S5",
+      "S9",
+      "S15",
+      "S17",
+      "S20"
+    ],
+    "double": [
+      "D11",
+      "D16",
+      "D19",
+      "D23"
+    ],
+    "coop": [
+      2
+    ]
+  },
+  {
     "id": "o001",
     "channel": 2,
-    "titleKo": "인조이 더 쇼",
+    "titleKo": "엔조이 더 쇼",
     "titleEn": "Enjoy The Show",
     "artist": "RiraN ft. Negoto Bunnyla",
     "bpm": "160",
@@ -7341,6 +7420,30 @@
     "coop": []
   },
   {
+    "id": "o333",
+    "channel": 2,
+    "titleKo": "유령혈차",
+    "titleEn": "Ghost Bloody Train",
+    "artist": "Fiverwater",
+    "bpm": "192",
+    "single": [
+      "S11",
+      "S15",
+      "S18",
+      "S21",
+      "S23"
+    ],
+    "double": [
+      "D17",
+      "D20",
+      "D23",
+      "D25"
+    ],
+    "coop": [
+      2
+    ]
+  },
+  {
     "id": "w001",
     "channel": 3,
     "titleKo": "크래쉬 랜딩 랑데부",
@@ -10038,6 +10141,48 @@
       "D15",
       "D19",
       "D23"
+    ],
+    "coop": []
+  },
+  {
+    "id": "w128",
+    "channel": 3,
+    "titleKo": "베이스라인 하고 있니? ㅎ",
+    "titleEn": "Can I friend you on Bassbook? lol",
+    "artist": "Camellia & Nanahira",
+    "bpm": "128",
+    "single": [
+      "S04",
+      "S07",
+      "S11",
+      "S17",
+      "S19",
+      "S22"
+    ],
+    "double": [
+      "D11",
+      "D20",
+      "D25"
+    ],
+    "coop": []
+  },
+  {
+    "id": "w129",
+    "channel": 3,
+    "titleKo": "L (PIU Edit)",
+    "titleEn": "L (PIU Edit)",
+    "artist": "Ice",
+    "bpm": "155",
+    "single": [
+      "S12",
+      "S18",
+      "S22",
+      "S24"
+    ],
+    "double": [
+      "D19",
+      "D24",
+      "D27"
     ],
     "coop": []
   },
