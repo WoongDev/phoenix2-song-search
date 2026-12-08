@@ -503,6 +503,56 @@
     "halfdouble": []
   },
   {
+    "id": "k021",
+    "channel": 1,
+    "titleKo": "네모네모",
+    "titleEn": "NEMONEMO",
+    "artist": "최예나",
+    "bpm": "138",
+    "single": [
+      "S2",
+      "S4",
+      "S6",
+      "S10",
+      "S15",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D11",
+      "D16",
+      "D19",
+      "D22"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "k022",
+    "channel": 1,
+    "titleKo": "아이 돈 케어",
+    "titleEn": "I DONT CARE",
+    "artist": "Baby DONT Cry",
+    "bpm": "165",
+    "single": [
+      "S2",
+      "S4",
+      "S7",
+      "S10",
+      "S16",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D6",
+      "D14",
+      "D19",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
     "id": "o001",
     "channel": 2,
     "titleKo": "엔조이 더 쇼",
@@ -7797,6 +7847,161 @@
     "halfdouble": []
   },
   {
+    "id": "o334",
+    "channel": 2,
+    "titleKo": "메피츠",
+    "titleEn": "Mephitz",
+    "artist": "litmus* as Ester",
+    "bpm": "195",
+    "single": [
+      "S12",
+      "S16",
+      "S18",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D15",
+      "D18",
+      "D21",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o335",
+    "channel": 2,
+    "titleKo": "꼬리별",
+    "titleEn": "Falling Stars",
+    "artist": "WyvernP",
+    "bpm": "200",
+    "single": [
+      "S9",
+      "S13",
+      "S17",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D16",
+      "D20",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o336",
+    "channel": 2,
+    "titleKo": "언틸 디파인드",
+    "titleEn": "Until Defined",
+    "artist": "Palami feat. Dyon Joo & neur6sia",
+    "bpm": "180",
+    "single": [
+      "S12",
+      "S15",
+      "S19",
+      "S21"
+    ],
+    "double": [
+      "D16",
+      "D21",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o337",
+    "channel": 2,
+    "titleKo": "스톰 체이서",
+    "titleEn": "Storm Chaser",
+    "artist": "r300k",
+    "bpm": "123.45",
+    "single": [
+      "S7",
+      "S10",
+      "S15",
+      "S18",
+      "S22"
+    ],
+    "double": [
+      "D11",
+      "D16",
+      "D20",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o338",
+    "channel": 2,
+    "titleKo": "::포인트_니모::",
+    "titleEn": "::POINT_NEMO::",
+    "artist": "xi",
+    "bpm": "100~440",
+    "single": [
+      "S15",
+      "S17",
+      "S21",
+      "S23"
+    ],
+    "double": [
+      "D19",
+      "D23",
+      "D26"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o339",
+    "channel": 2,
+    "titleKo": "파사칼리아 2",
+    "titleEn": "Passacaglia II",
+    "artist": "SynthWulf",
+    "bpm": "170~400",
+    "single": [
+      "S13",
+      "S16",
+      "S19",
+      "S22"
+    ],
+    "double": [
+      "D16",
+      "D20",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o340",
+    "channel": 2,
+    "titleKo": "엘러베이트",
+    "titleEn": "ELEVATE",
+    "artist": "Jorts",
+    "bpm": "174",
+    "single": [
+      "S4",
+      "S7",
+      "S11",
+      "S16",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D13",
+      "D18",
+      "D20",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
     "id": "w001",
     "channel": 3,
     "titleKo": "크래쉬 랜딩 랑데부",
@@ -10664,6 +10869,93 @@
       "D19",
       "D24",
       "D27"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w130",
+    "channel": 3,
+    "titleKo": "피살리스",
+    "titleEn": "PHYSALIS",
+    "artist": "TAG",
+    "bpm": "200",
+    "single": [
+      "S15",
+      "S19",
+      "S22",
+      "S24"
+    ],
+    "double": [
+      "D17",
+      "D20",
+      "D24",
+      "D26"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w131",
+    "channel": 3,
+    "titleKo": "어썰트 택시",
+    "titleEn": "Assault TAXI",
+    "artist": "∀S∀",
+    "bpm": "154",
+    "single": [
+      "S13",
+      "S15",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D14",
+      "D20",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w132",
+    "channel": 3,
+    "titleKo": "뱀부",
+    "titleEn": "Bamboo",
+    "artist": "RISH feat.Choko",
+    "bpm": "5~315",
+    "single": [
+      "S17",
+      "S19",
+      "S21",
+      "S23"
+    ],
+    "double": [
+      "D18",
+      "D22",
+      "D25"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w133",
+    "channel": 3,
+    "titleKo": "울트라 시너지 매트릭스",
+    "titleEn": "ULTRA SYNERGY MATRIX",
+    "artist": "Tanchiky",
+    "bpm": "160",
+    "single": [
+      "S4",
+      "S7",
+      "S10",
+      "S16",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D15",
+      "D20",
+      "D23"
     ],
     "coop": [],
     "halfdouble": []
@@ -13965,6 +14257,423 @@
       "D16",
       "D18",
       "D21"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs011",
+    "channel": 8,
+    "titleKo": "트랜스미션",
+    "titleEn": "Transmission",
+    "artist": "Sakuzyo",
+    "bpm": "100~225",
+    "single": [
+      "S9",
+      "S15",
+      "S21",
+      "S23"
+    ],
+    "double": [
+      "D17",
+      "D22",
+      "D25"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs012",
+    "channel": 8,
+    "titleKo": "체스 앤드 체이스",
+    "titleEn": "Chess and Chase",
+    "artist": "litmus* ft. CielA",
+    "bpm": "128",
+    "single": [
+      "S7",
+      "S10",
+      "S14",
+      "S17",
+      "S20"
+    ],
+    "double": [
+      "D12",
+      "D16",
+      "D18",
+      "D22"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs013",
+    "channel": 8,
+    "titleKo": "실라프즈",
+    "titleEn": "Sylaphz",
+    "artist": "onoken",
+    "bpm": "204",
+    "single": [
+      "S14",
+      "S18",
+      "S21",
+      "S24"
+    ],
+    "double": [
+      "D16",
+      "D20",
+      "D23",
+      "D26"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs014",
+    "channel": 8,
+    "titleKo": "패스트리 믹스",
+    "titleEn": "Pastry Mix",
+    "artist": "Sobrem",
+    "bpm": "180",
+    "single": [
+      "S14",
+      "S17",
+      "S20",
+      "S23"
+    ],
+    "double": [
+      "D19",
+      "D22",
+      "D25"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs015",
+    "channel": 8,
+    "titleKo": "러브 위치",
+    "titleEn": "Love Witch",
+    "artist": "SHK",
+    "bpm": "155~170",
+    "single": [
+      "S13",
+      "S16",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D16",
+      "D18",
+      "D20",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs016",
+    "channel": 8,
+    "titleKo": "갤럭틱 메트로놈",
+    "titleEn": "Galactic Metronome",
+    "artist": "Essbee",
+    "bpm": "216",
+    "single": [
+      "S10",
+      "S15",
+      "S19",
+      "S22",
+      "S24"
+    ],
+    "double": [
+      "D17",
+      "D21",
+      "D24",
+      "D26"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs017",
+    "channel": 8,
+    "titleKo": "언더 더 크리스마스 스타즈",
+    "titleEn": "Under the Christmas Stars",
+    "artist": "MAX",
+    "bpm": "128",
+    "single": [
+      "S2",
+      "S4",
+      "S7",
+      "S11",
+      "S15",
+      "S18"
+    ],
+    "double": [
+      "D5",
+      "D13",
+      "D16",
+      "D19"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs018",
+    "channel": 8,
+    "titleKo": "스카이바운드",
+    "titleEn": "Skybound",
+    "artist": "Yamajet",
+    "bpm": "192",
+    "single": [
+      "S16",
+      "S18",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D20",
+      "D22",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs019",
+    "channel": 8,
+    "titleKo": "드롭 프론티어",
+    "titleEn": "DROP FRONT!ER",
+    "artist": "xi",
+    "bpm": "223",
+    "single": [
+      "S16",
+      "S19",
+      "S22",
+      "S25"
+    ],
+    "double": [
+      "D18",
+      "D24",
+      "D27"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs020",
+    "channel": 8,
+    "titleKo": "모리건",
+    "titleEn": "Morrighan",
+    "artist": "ryhki",
+    "bpm": "160",
+    "single": [
+      "S16",
+      "S18",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D20",
+      "D22",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs021",
+    "channel": 8,
+    "titleKo": "갤럭틱 터미너스",
+    "titleEn": "Galactic Terminus",
+    "artist": "Reku Mochizuki",
+    "bpm": "145",
+    "single": [
+      "S3",
+      "S7",
+      "S11",
+      "S16",
+      "S18",
+      "S20"
+    ],
+    "double": [
+      "D13",
+      "D19",
+      "D22"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs022",
+    "channel": 8,
+    "titleKo": "더 라스트 스탠드",
+    "titleEn": "The Last Stand",
+    "artist": "3R2",
+    "bpm": "172",
+    "single": [
+      "S4",
+      "S7",
+      "S11",
+      "S16",
+      "S19",
+      "S21"
+    ],
+    "double": [
+      "D14",
+      "D20",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs023",
+    "channel": 8,
+    "titleKo": "더 디컨스트럭션",
+    "titleEn": "The Deconstruction",
+    "artist": "Hommarju",
+    "bpm": "195",
+    "single": [
+      "S13",
+      "S17",
+      "S19",
+      "S22"
+    ],
+    "double": [
+      "D17",
+      "D20",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs024",
+    "channel": 8,
+    "titleKo": "리인카네이트 인 \"A\"",
+    "titleEn": "Reincarnate in \"A\"",
+    "artist": "TAG underground overlay",
+    "bpm": "65~220",
+    "single": [
+      "S16",
+      "S19",
+      "S22",
+      "S25"
+    ],
+    "double": [
+      "D21",
+      "D24",
+      "D27"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs025",
+    "channel": 8,
+    "titleKo": "버닝 슈퍼노바 feat. neur6sia",
+    "titleEn": "Burning SuperNova feat. neur6sia",
+    "artist": "Palami",
+    "bpm": "210",
+    "single": [
+      "S13",
+      "S16",
+      "S19",
+      "S21",
+      "S23"
+    ],
+    "double": [
+      "D17",
+      "D22",
+      "D25"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs026",
+    "channel": 8,
+    "titleKo": "무제",
+    "titleEn": "untitled",
+    "artist": "Apo11o program & NOMA ft.Hana Kagenui & K",
+    "bpm": "200",
+    "single": [
+      "S13",
+      "S16",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D17",
+      "D21",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs027",
+    "channel": 8,
+    "titleKo": "타임 원더러",
+    "titleEn": "Time wanderer",
+    "artist": "uma",
+    "bpm": "183",
+    "single": [
+      "S13",
+      "S16",
+      "S19",
+      "S21"
+    ],
+    "double": [
+      "D15",
+      "D18",
+      "D21",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs028",
+    "channel": 8,
+    "titleKo": "화이트메어",
+    "titleEn": "Whitemare",
+    "artist": "Apo11o program ft.ChumuNote",
+    "bpm": "153",
+    "single": [
+      "S4",
+      "S7",
+      "S11",
+      "S16",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D14",
+      "D20",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "rs029",
+    "channel": 8,
+    "titleKo": "이글 스트라이크",
+    "titleEn": "Eagle Strike",
+    "artist": "kanone",
+    "bpm": "169",
+    "single": [
+      "S15",
+      "S17",
+      "S19",
+      "S21"
+    ],
+    "double": [
+      "D17",
+      "D19",
+      "D21",
+      "D24"
     ],
     "coop": [],
     "halfdouble": []
