@@ -13367,11 +13367,10 @@
     "artist": "BanYa Production",
     "bpm": "145-158",
     "single": [
-      "S10"
+      "S10",
+      "S19"
     ],
-    "double": [
-      "D19"
-    ],
+    "double": [],
     "coop": [],
     "halfdouble": []
   },
