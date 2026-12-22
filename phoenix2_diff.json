@@ -3548,23 +3548,6 @@
       }
     },
     {
-      "id": "r017",
-      "changes": {
-        "single": {
-          "removed": [
-            "S19"
-          ],
-          "added": []
-        },
-        "double": {
-          "removed": [],
-          "added": [
-            "D19"
-          ]
-        }
-      }
-    },
-    {
       "id": "w058",
       "changes": {
         "single": {
