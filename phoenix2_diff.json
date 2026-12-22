@@ -3245,19 +3245,6 @@
       }
     },
     {
-      "id": "c022",
-      "changes": {
-        "single": {
-          "removed": [
-            "S7"
-          ],
-          "added": [
-            "S17"
-          ]
-        }
-      }
-    },
-    {
       "id": "w059",
       "changes": {
         "double": {
