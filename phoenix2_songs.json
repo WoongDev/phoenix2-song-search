@@ -553,6 +553,55 @@
     "halfdouble": []
   },
   {
+    "id": "k023",
+    "channel": 1,
+    "titleKo": "아이 디드 잇",
+    "titleEn": "I Did It",
+    "artist": "AxMxP",
+    "bpm": "129",
+    "single": [
+      "S2",
+      "S4",
+      "S7",
+      "S16",
+      "S18",
+      "S22"
+    ],
+    "double": [
+      "D10",
+      "D17",
+      "D21",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "k024",
+    "channel": 1,
+    "titleKo": "버블 검",
+    "titleEn": "BUBBLE GUM",
+    "artist": "Kep1er",
+    "bpm": "119",
+    "single": [
+      "S1",
+      "S3",
+      "S5",
+      "S9",
+      "S14",
+      "S17",
+      "S19"
+    ],
+    "double": [
+      "D6",
+      "D15",
+      "D18",
+      "D22"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
     "id": "o001",
     "channel": 2,
     "titleKo": "엔조이 더 쇼",
@@ -8002,6 +8051,97 @@
     "halfdouble": []
   },
   {
+    "id": "o341",
+    "channel": 2,
+    "titleKo": "엠브레이스 오브 제퍼",
+    "titleEn": "Embrace of Zephyr",
+    "artist": "Essbee",
+    "bpm": "230",
+    "single": [
+      "S14",
+      "S18",
+      "S21",
+      "S24"
+    ],
+    "double": [
+      "D17",
+      "D21",
+      "D24",
+      "D26"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o342",
+    "channel": 2,
+    "titleKo": "판타지아 소나타 리벤지",
+    "titleEn": "Fantasia Sonata Revenge",
+    "artist": "PYKAMIA",
+    "bpm": "200",
+    "single": [
+      "S12",
+      "S15",
+      "S17",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D14",
+      "D17",
+      "D21",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o343",
+    "channel": 2,
+    "titleKo": "세이브 유어셀프",
+    "titleEn": "Save Yourself",
+    "artist": "litmus* ft. Miori Celesta",
+    "bpm": "97",
+    "single": [
+      "S4",
+      "S7",
+      "S11",
+      "S14",
+      "S17",
+      "S20",
+      "S22"
+    ],
+    "double": [
+      "D14",
+      "D18",
+      "D21",
+      "D24"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "o344",
+    "channel": 2,
+    "titleKo": "우미카제 모멘트",
+    "titleEn": "Umikaze Moment",
+    "artist": "*wakadori + saaa",
+    "bpm": "82.8571~145",
+    "single": [
+      "S9",
+      "S12",
+      "S17",
+      "S21"
+    ],
+    "double": [
+      "D14",
+      "D18",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
     "id": "w001",
     "channel": 3,
     "titleKo": "크래쉬 랜딩 랑데부",
@@ -10955,6 +11095,97 @@
     "double": [
       "D15",
       "D20",
+      "D23"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w134",
+    "channel": 3,
+    "titleKo": "온슬롯",
+    "titleEn": "Onslaught",
+    "artist": "USAO",
+    "bpm": "212",
+    "single": [
+      "S14",
+      "S17",
+      "S20",
+      "S22",
+      "S24"
+    ],
+    "double": [
+      "D21",
+      "D24",
+      "D27"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w135",
+    "channel": 3,
+    "titleKo": "퓨쳐리스틱 클락",
+    "titleEn": "futuristic clock",
+    "artist": "Ω (NAOKI underground)",
+    "bpm": "120~180",
+    "single": [
+      "S11",
+      "S15",
+      "S18",
+      "S21",
+      "S23"
+    ],
+    "double": [
+      "D13",
+      "D18",
+      "D23",
+      "D25"
+    ],
+    "coop": [],
+    "halfdouble": []
+  },
+  {
+    "id": "w136",
+    "channel": 3,
+    "titleKo": "스카이폴",
+    "titleEn": "Skyfall",
+    "artist": "PIKASONIC & Tatsunoshin",
+    "bpm": "175",
+    "single": [
+      "S4",
+      "S7",
+      "S11",
+      "S16",
+      "S18",
+      "S20"
+    ],
+    "double": [
+      "D13",
+      "D19",
+      "D22"
+    ],
+    "coop": [
+      2
+    ],
+    "halfdouble": []
+  },
+  {
+    "id": "w137",
+    "channel": 3,
+    "titleKo": "시노노메",
+    "titleEn": "Shinonome",
+    "artist": "DJ Noriken",
+    "bpm": "175",
+    "single": [
+      "S12",
+      "S15",
+      "S18",
+      "S21"
+    ],
+    "double": [
+      "D14",
+      "D18",
       "D23"
     ],
     "coop": [],
