@@ -489,19 +489,6 @@
       }
     },
     {
-      "id": "o115",
-      "changes": {
-        "double": {
-          "removed": [
-            "D18"
-          ],
-          "added": [
-            "D19"
-          ]
-        }
-      }
-    },
-    {
       "id": "w010",
       "changes": {
         "single": {
@@ -1665,19 +1652,6 @@
       }
     },
     {
-      "id": "c006",
-      "changes": {
-        "double": {
-          "removed": [
-            "D15"
-          ],
-          "added": [
-            "D16"
-          ]
-        }
-      }
-    },
-    {
       "id": "r029",
       "changes": {
         "single": {
@@ -1866,14 +1840,6 @@
     {
       "id": "o053",
       "changes": {
-        "single": {
-          "removed": [
-            "S19"
-          ],
-          "added": [
-            "S18"
-          ]
-        },
         "double": {
           "removed": [
             "D23"
@@ -2940,8 +2906,7 @@
       "changes": {
         "single": {
           "removed": [
-            "S13",
-            "S17"
+            "S13"
           ],
           "added": [
             "S14"
@@ -3280,19 +3245,6 @@
       }
     },
     {
-      "id": "c022",
-      "changes": {
-        "single": {
-          "removed": [
-            "S7"
-          ],
-          "added": [
-            "S17"
-          ]
-        }
-      }
-    },
-    {
       "id": "w059",
       "changes": {
         "double": {
@@ -3578,23 +3530,6 @@
           ],
           "added": [
             "S21"
-          ]
-        }
-      }
-    },
-    {
-      "id": "r017",
-      "changes": {
-        "single": {
-          "removed": [
-            "S19"
-          ],
-          "added": []
-        },
-        "double": {
-          "removed": [],
-          "added": [
-            "D19"
           ]
         }
       }
