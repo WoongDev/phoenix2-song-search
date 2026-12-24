@@ -80,7 +80,7 @@
   {
     "id": "k004",
     "channel": 1,
-    "titleKo": "404 (New Era)",
+    "titleKo": "404 (뉴 에라)",
     "titleEn": "404 (New Era)",
     "artist": "KiiiKiii",
     "bpm": "127",
@@ -153,7 +153,7 @@
   {
     "id": "k007",
     "channel": 1,
-    "titleKo": "노스탤지어",
+    "titleKo": "노스텔지어",
     "titleEn": "Nostalgia",
     "artist": "Woody",
     "bpm": "100",
@@ -623,7 +623,7 @@
   {
     "id": "o002",
     "channel": 2,
-    "titleKo": "퍼니시먼트 레스토랑",
+    "titleKo": "응징 레스토랑",
     "titleEn": "Punishment Restaurant",
     "artist": "memme",
     "bpm": "175",
@@ -1098,7 +1098,7 @@
   {
     "id": "o023",
     "channel": 2,
-    "titleKo": "할로윈 파티 멀티버스",
+    "titleKo": "할로윈 파티 ~Multiverse~",
     "titleEn": "Halloween Party ~Multiverse~",
     "artist": "SHK",
     "bpm": "160",
@@ -2627,7 +2627,7 @@
   {
     "id": "o090",
     "channel": 2,
-    "titleKo": "라 그랑 루즈",
+    "titleKo": "라 그랑드 루즈",
     "titleEn": "Le Grand Rouge",
     "artist": "KIEN",
     "bpm": "166",
@@ -2832,7 +2832,7 @@
   {
     "id": "o099",
     "channel": 2,
-    "titleKo": "오르비트 스태빌라이저",
+    "titleKo": "오르비트 스테빌라이저",
     "titleEn": "Orbit Stabilizer",
     "artist": "DM Ashura",
     "bpm": "155",
@@ -3937,7 +3937,7 @@
   {
     "id": "o147",
     "channel": 2,
-    "titleKo": "갓코이",
+    "titleKo": "캇코이",
     "titleEn": "Katkoi",
     "artist": "M2U",
     "bpm": "180",
@@ -4282,7 +4282,7 @@
   {
     "id": "o163",
     "channel": 2,
-    "titleKo": "리무버블 디스크",
+    "titleKo": "리무버블 디스코",
     "titleEn": "Removable Disk0",
     "artist": "Doin",
     "bpm": "130",
@@ -4487,7 +4487,7 @@
   {
     "id": "o172",
     "channel": 2,
-    "titleKo": "어나힐레이터 메소드",
+    "titleKo": "어나이얼레이터 메소드",
     "titleEn": "Annihilator Method",
     "artist": "DM Ashura",
     "bpm": "192",
@@ -4802,7 +4802,7 @@
   {
     "id": "o186",
     "channel": 2,
-    "titleKo": "이그니스 패터스(DM Ashura Mix)",
+    "titleKo": "이그니스 패터스(DM Ashura 믹스)",
     "titleEn": "Ignis Fatuus(DM Ashura Mix)",
     "artist": "BanYa & DM Ashura",
     "bpm": "220",
@@ -4826,7 +4826,7 @@
   {
     "id": "o187",
     "channel": 2,
-    "titleKo": "러브 이즈 어 데인저 존(Cranky Mix)",
+    "titleKo": "러브 이즈 어 데인저 존(Cranky 믹스)",
     "titleEn": "Love Is A Danger Zone(Cranky Mix)",
     "artist": "BanYa & Cranky",
     "bpm": "155",
@@ -4851,7 +4851,7 @@
   {
     "id": "o188",
     "channel": 2,
-    "titleKo": "힙노시스 (SynthWulf Mix)",
+    "titleKo": "힙노시스(SynthWulf 믹스)",
     "titleEn": "Hypnosis (SynthWulf Mix)",
     "artist": "BanYa & SynthWulf",
     "bpm": "175",
@@ -4918,7 +4918,7 @@
   {
     "id": "o191",
     "channel": 2,
-    "titleKo": "액시던트",
+    "titleKo": "엑시던트",
     "titleEn": "Accident",
     "artist": "MAX",
     "bpm": "183",
@@ -5643,7 +5643,7 @@
   {
     "id": "o225",
     "channel": 2,
-    "titleKo": "헬로 윌리엄",
+    "titleKo": "안녕 윌리엄",
     "titleEn": "Hello William",
     "artist": "BanYa Production",
     "bpm": "117",
@@ -5853,7 +5853,7 @@
   {
     "id": "o235",
     "channel": 2,
-    "titleKo": "젓가락 행진곡",
+    "titleKo": "젓가락 변주곡",
     "titleEn": "Chopsticks Challenge",
     "artist": "Yahpp",
     "bpm": "128",
@@ -5915,7 +5915,7 @@
   {
     "id": "o238",
     "channel": 2,
-    "titleKo": "케이.오.에이 : 앨리스 인 원더월드",
+    "titleKo": "케이.오.에이 : 엘리스 인 원더월드",
     "titleEn": "K.O.A: Alice In Wonderworld",
     "artist": "BahyaProduction",
     "bpm": "156",
@@ -5997,7 +5997,7 @@
   {
     "id": "o242",
     "channel": 2,
-    "titleKo": "펌트리스 8Bit ver.",
+    "titleKo": "펌트리스 8비트 ver.",
     "titleEn": "Pumptris 8Bit ver",
     "artist": "Yahpp",
     "bpm": "162",
@@ -6034,7 +6034,7 @@
   {
     "id": "o244",
     "channel": 2,
-    "titleKo": "비트 오브 고스트",
+    "titleKo": "비트 더 고스트",
     "titleEn": "Beat the Ghost",
     "artist": "BanYa Production",
     "bpm": "124",
@@ -6135,7 +6135,7 @@
   {
     "id": "o249",
     "channel": 2,
-    "titleKo": "펌트리스 꽈트로",
+    "titleKo": "펌트리스 꽈뜨로",
     "titleEn": "Pumptris Quattro",
     "artist": "Yahpp",
     "bpm": "153",
@@ -6303,7 +6303,7 @@
   {
     "id": "o257",
     "channel": 2,
-    "titleKo": "두 유 노 댓-올드 스쿨",
+    "titleKo": "두 유 노우 댓-올드 스쿨",
     "titleEn": "Do U Know That-Old School",
     "artist": "BanYa Production",
     "bpm": "120",
@@ -8118,7 +8118,7 @@
   {
     "id": "w002",
     "channel": 3,
-    "titleKo": "콰투오록스",
+    "titleKo": "콰투오룩스",
     "titleEn": "QUATTUORUX",
     "artist": "D-D-Dice Vs. Tanchiky Vs. Karameru",
     "bpm": "220",
@@ -8161,7 +8161,7 @@
   {
     "id": "w004",
     "channel": 3,
-    "titleKo": "인피니트 에너지 오버도즈",
+    "titleKo": "인피니트 에너지 -Overdoze-",
     "titleEn": "INFiNiTE ENERZY -Overdoze-",
     "artist": "Reku Mochizuki",
     "bpm": "180",
@@ -8992,7 +8992,7 @@
   {
     "id": "w041",
     "channel": 3,
-    "titleKo": "플래쉬 아웃",
+    "titleKo": "플래시 아웃",
     "titleEn": "FLVSH OUT",
     "artist": "Getty",
     "bpm": "160",
@@ -9194,7 +9194,7 @@
   {
     "id": "w050",
     "channel": 3,
-    "titleKo": "트릭 크래쉬",
+    "titleKo": "트릭크래쉬 220",
     "titleEn": "TRICKL4SH 220",
     "artist": "Lite Show Magic",
     "bpm": "220",
@@ -10114,7 +10114,7 @@
   {
     "id": "w091",
     "channel": 3,
-    "titleKo": "밀키 웨이",
+    "titleKo": "밀키 웨이 갤럭시",
     "titleEn": "Milky Way Galaxy",
     "artist": "3R2",
     "bpm": "175",
@@ -10710,7 +10710,7 @@
   {
     "id": "w118",
     "channel": 3,
-    "titleKo": "트라이브 어태커",
+    "titleKo": "트라이브 어택커",
     "titleEn": "Tribe Attacker",
     "artist": "Hi-G",
     "bpm": "165",
@@ -11102,7 +11102,7 @@
   {
     "id": "c001",
     "channel": 4,
-    "titleKo": "드림 체이서스",
+    "titleKo": "드림체이서즈",
     "titleEn": "Dreamchasers",
     "artist": "s-don",
     "bpm": "155",
@@ -11779,7 +11779,7 @@
   {
     "id": "c031",
     "channel": 4,
-    "titleKo": "비쥬얼 드림 2 (인 픽션)",
+    "titleKo": "비주얼 드림 2 (인 픽션)",
     "titleEn": "Visual Dream II (In Fiction)",
     "artist": "Aragon",
     "bpm": "175",
@@ -12755,7 +12755,7 @@
   {
     "id": "s030",
     "channel": 5,
-    "titleKo": "이그니스 패터스(DM Ashura Mix) - SHORT CUT -",
+    "titleKo": "이그니스 패터스(DM Ashura 믹스) - SHORT CUT -",
     "titleEn": "Ignis Fatuus(DM Ashura Mix) - SHORT CUT -",
     "artist": "BanYa & DM Ashura",
     "bpm": "220",
@@ -12771,7 +12771,7 @@
   {
     "id": "s031",
     "channel": 5,
-    "titleKo": "FFF - SHORT CUT -",
+    "titleKo": "에프 에프 에프 - SHORT CUT -",
     "titleEn": "FFF - SHORT CUT -",
     "artist": "Doin",
     "bpm": "200",
@@ -13099,7 +13099,7 @@
   {
     "id": "s051",
     "channel": 5,
-    "titleKo": "케이.오.에이 : 앨리스 인 원더랜드 - SHORT CUT -",
+    "titleKo": "케이.오.에이 : 엘리스 인 원더월드 - SHORT CUT -",
     "titleEn": "K.O.A : Alice In Wonderworld - SHORT CUT -",
     "artist": "BanYa Production",
     "bpm": "156",
@@ -13134,7 +13134,7 @@
   {
     "id": "s053",
     "channel": 5,
-    "titleKo": "펌트리스 8Bit ver. - SHORT CUT -",
+    "titleKo": "펌트리스 8비트 ver. - SHORT CUT -",
     "titleEn": "Pumptris 8Bit ver. - SHORT CUT -",
     "artist": "Yahpp",
     "bpm": "162",
@@ -13487,7 +13487,7 @@
   {
     "id": "r011",
     "channel": 6,
-    "titleKo": "아발린퀴엠",
+    "titleKo": "아발란퀴엠",
     "titleEn": "Avalanquiem",
     "artist": "MAX & memme",
     "bpm": "175",
@@ -13948,7 +13948,7 @@
   {
     "id": "r038",
     "channel": 6,
-    "titleKo": "인피니티 RMX",
+    "titleKo": "인피니티 리믹스",
     "titleEn": "Infinity RMX",
     "artist": "SynthWulf & MAX",
     "bpm": "175",
@@ -14086,7 +14086,7 @@
   {
     "id": "f008",
     "channel": 7,
-    "titleKo": "젓가락 행진곡 - FULL SONG -",
+    "titleKo": "젓가락 변주곡 - FULL SONG -",
     "titleEn": "Chopsticks Challenge - FULL SONG -",
     "artist": "Yahpp",
     "bpm": "128",
