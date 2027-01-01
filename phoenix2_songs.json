@@ -2255,7 +2255,12 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H11",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "o074",
@@ -2281,7 +2286,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H16",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o075",
@@ -2302,7 +2312,11 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H15",
+      "H18"
+    ]
   },
   {
     "id": "o076",
@@ -2325,7 +2339,12 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H12",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o077",
@@ -2345,7 +2364,11 @@
       "D28"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H22",
+      "H25",
+      "H27"
+    ]
   },
   {
     "id": "o078",
@@ -2368,7 +2391,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H17",
+      "H22"
+    ]
   },
   {
     "id": "o079",
@@ -2391,7 +2418,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H13",
+      "H18",
+      "H21"
+    ]
   },
   {
     "id": "o080",
@@ -2414,7 +2446,11 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H16",
+      "H20"
+    ]
   },
   {
     "id": "o081",
@@ -2485,7 +2521,12 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H20",
+      "H23",
+      "H24"
+    ]
   },
   {
     "id": "o084",
@@ -2510,7 +2551,12 @@
     "coop": [
       4
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H18",
+      "H22",
+      "H24"
+    ]
   },
   {
     "id": "o085",
@@ -2532,7 +2578,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H16",
+      "H21",
+      "H22"
+    ]
   },
   {
     "id": "o086",
@@ -2553,7 +2604,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H21",
+      "H25"
+    ]
   },
   {
     "id": "o087",
@@ -2577,7 +2632,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "o088",
@@ -2599,7 +2659,11 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H12",
+      "H18"
+    ]
   },
   {
     "id": "o089",
@@ -2622,7 +2686,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H16",
+      "H18"
+    ]
   },
   {
     "id": "o090",
@@ -2642,7 +2710,10 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o091",
@@ -2663,7 +2734,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "o092",
@@ -2685,7 +2760,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18"
+    ]
   },
   {
     "id": "o093",
@@ -2709,7 +2787,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H16",
+      "H19"
+    ]
   },
   {
     "id": "o094",
@@ -2733,7 +2815,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H16",
+      "H21"
+    ]
   },
   {
     "id": "o095",
@@ -2758,7 +2844,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "o096",
@@ -2783,7 +2873,13 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H12",
+      "H17",
+      "H21",
+      "H24"
+    ]
   },
   {
     "id": "o097",
@@ -2806,7 +2902,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "o098",
@@ -2827,7 +2927,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H21"
+    ]
   },
   {
     "id": "o099",
@@ -2849,7 +2952,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "o100",
@@ -2871,7 +2978,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o101",
@@ -2895,7 +3006,12 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H15",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "o102",
@@ -2915,7 +3031,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "o103",
@@ -2940,7 +3060,11 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o104",
@@ -2967,7 +3091,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H15",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o105",
@@ -3188,7 +3317,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o114",
@@ -3214,7 +3348,12 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H12",
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "o115",
@@ -3236,7 +3375,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17",
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "o116",
@@ -3259,7 +3403,12 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H14",
+      "H16",
+      "H17"
+    ]
   },
   {
     "id": "o117",
@@ -3281,7 +3430,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o118",
@@ -3303,7 +3456,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o119",
@@ -3325,7 +3482,12 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H14",
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "o120",
@@ -3349,7 +3511,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o121",
@@ -3371,7 +3537,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o122",
@@ -3393,7 +3563,11 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H23",
+      "H25"
+    ]
   },
   {
     "id": "o123",
@@ -3416,7 +3590,12 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H16",
+      "H21",
+      "H25"
+    ]
   },
   {
     "id": "o124",
@@ -3437,7 +3616,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "o125",
@@ -3458,7 +3641,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H14",
+      "H18",
+      "H21"
+    ]
   },
   {
     "id": "o126",
@@ -3478,7 +3666,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H18"
+    ]
   },
   {
     "id": "o127",
@@ -3500,7 +3691,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "o128",
@@ -3527,7 +3722,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "o129",
@@ -3552,7 +3752,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o130",
@@ -3573,7 +3777,11 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H15",
+      "H18"
+    ]
   },
   {
     "id": "o131",
@@ -3593,7 +3801,10 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H19"
+    ]
   },
   {
     "id": "o132",
@@ -3614,7 +3825,11 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "o133",
@@ -3637,7 +3852,10 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H20"
+    ]
   },
   {
     "id": "o134",
@@ -3659,7 +3877,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o135",
@@ -3680,7 +3902,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "o136",
@@ -3700,7 +3926,10 @@
       "D17"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H16"
+    ]
   },
   {
     "id": "o137",
@@ -3843,7 +4072,13 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H13",
+      "H17",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "o143",
@@ -3864,7 +4099,11 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H22",
+      "H25"
+    ]
   },
   {
     "id": "o144",
@@ -3888,7 +4127,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "o145",
@@ -3909,7 +4152,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H18",
+      "H19"
+    ]
   },
   {
     "id": "o146",
@@ -3932,7 +4179,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19"
+    ]
   },
   {
     "id": "o147",
@@ -3955,7 +4205,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H15",
+      "H18"
+    ]
   },
   {
     "id": "o148",
@@ -3977,7 +4231,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18"
+    ]
   },
   {
     "id": "o149",
@@ -3996,7 +4253,10 @@
       "D15"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H14"
+    ]
   },
   {
     "id": "o150",
@@ -4020,7 +4280,11 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H23",
+      "H24"
+    ]
   },
   {
     "id": "o151",
@@ -4042,7 +4306,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19"
+    ]
   },
   {
     "id": "o152",
@@ -4065,7 +4332,10 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18"
+    ]
   },
   {
     "id": "o153",
@@ -4091,7 +4361,12 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H19",
+      "H24"
+    ]
   },
   {
     "id": "o154",
@@ -4111,7 +4386,10 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19"
+    ]
   },
   {
     "id": "o155",
@@ -4133,7 +4411,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o156",
@@ -4154,7 +4436,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H17"
+    ]
   },
   {
     "id": "o157",
@@ -4175,7 +4460,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19"
+    ]
   },
   {
     "id": "o158",
@@ -4197,7 +4485,11 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "o159",
@@ -4216,7 +4508,10 @@
       "D16"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H16"
+    ]
   },
   {
     "id": "o160",
@@ -4236,7 +4531,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H20"
+    ]
   },
   {
     "id": "o161",
@@ -4256,7 +4554,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19"
+    ]
   },
   {
     "id": "o162",
@@ -4277,7 +4578,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "o163",
@@ -4299,7 +4604,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H16"
+    ]
   },
   {
     "id": "o164",
@@ -4325,7 +4633,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o165",
@@ -4349,7 +4661,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H14",
+      "H18"
+    ]
   },
   {
     "id": "o166",
@@ -4372,7 +4688,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "o167",
@@ -4394,7 +4714,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "o168",
@@ -4413,7 +4737,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H17"
+    ]
   },
   {
     "id": "o169",
@@ -4434,7 +4761,11 @@
       "D27"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H22",
+      "H25",
+      "H26"
+    ]
   },
   {
     "id": "o170",
@@ -4461,7 +4792,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H11",
+      "H16",
+      "H19"
+    ]
   },
   {
     "id": "o171",
@@ -4482,7 +4818,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H18"
+    ]
   },
   {
     "id": "o172",
@@ -4504,7 +4843,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "o173",
@@ -4526,7 +4869,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17"
+    ]
   },
   {
     "id": "o174",
@@ -4549,7 +4895,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H16",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "o175",
@@ -4569,7 +4920,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o176",
@@ -4593,7 +4948,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H20",
+      "H21"
+    ]
   },
   {
     "id": "o177",
@@ -4615,7 +4975,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17"
+    ]
   },
   {
     "id": "o178",
@@ -4637,7 +5000,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H14"
+    ]
   },
   {
     "id": "o179",
@@ -4658,7 +5024,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "o180",
@@ -4682,7 +5052,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o181",
@@ -4708,7 +5082,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H16",
+      "H18"
+    ]
   },
   {
     "id": "o182",
@@ -4729,7 +5107,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H13",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o183",
@@ -4750,7 +5133,11 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H15",
+      "H19"
+    ]
   },
   {
     "id": "o184",
@@ -4772,7 +5159,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20"
+    ]
   },
   {
     "id": "o185",
@@ -4797,7 +5187,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o186",
@@ -4821,7 +5215,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H18",
+      "H23",
+      "H24"
+    ]
   },
   {
     "id": "o187",
@@ -4846,7 +5245,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H15",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "o188",
@@ -4868,7 +5272,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H15",
+      "H18",
+      "H21"
+    ]
   },
   {
     "id": "o189",
@@ -4890,7 +5299,10 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H22"
+    ]
   },
   {
     "id": "o190",
@@ -4913,7 +5325,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H15",
+      "H17",
+      "H22"
+    ]
   },
   {
     "id": "o191",
@@ -4933,7 +5350,10 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19"
+    ]
   },
   {
     "id": "o192",
@@ -4954,7 +5374,11 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H20"
+    ]
   },
   {
     "id": "o193",
@@ -4975,7 +5399,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H17"
+    ]
   },
   {
     "id": "o194",
@@ -4999,7 +5426,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "o195",
@@ -5020,7 +5451,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18"
+    ]
   },
   {
     "id": "o196",
@@ -5043,7 +5477,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H17",
+      "H22"
+    ]
   },
   {
     "id": "o197",
@@ -5066,7 +5504,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17"
+    ]
   },
   {
     "id": "o198",
@@ -5087,7 +5528,10 @@
       "D10"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H10"
+    ]
   },
   {
     "id": "o199",
@@ -5110,7 +5554,12 @@
     "coop": [
       4
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H20",
+      "H21"
+    ]
   },
   {
     "id": "o200",
@@ -5133,7 +5582,11 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H24",
+      "H25"
+    ]
   },
   {
     "id": "o201",
@@ -5152,7 +5605,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o202",
@@ -5173,7 +5630,10 @@
       "D16"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H15"
+    ]
   },
   {
     "id": "o203",
@@ -5198,7 +5658,11 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o204",
@@ -5219,7 +5683,10 @@
       "D17"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H17"
+    ]
   },
   {
     "id": "o205",
@@ -5244,7 +5711,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o206",
@@ -5266,7 +5737,10 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H17"
+    ]
   },
   {
     "id": "o207",
@@ -5288,7 +5762,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o208",
@@ -5311,7 +5789,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20"
+    ]
   },
   {
     "id": "o209",
@@ -5332,7 +5813,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H18"
+    ]
   },
   {
     "id": "o210",
@@ -5375,7 +5859,10 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o212",
@@ -5433,7 +5920,11 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H15",
+      "H18"
+    ]
   },
   {
     "id": "o215",
@@ -5454,7 +5945,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H20",
+      "H21"
+    ]
   },
   {
     "id": "o216",
@@ -5481,7 +5976,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H24"
+    ]
   },
   {
     "id": "o217",
@@ -5499,7 +5998,10 @@
       "D15"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H15"
+    ]
   },
   {
     "id": "o218",
@@ -5520,7 +6022,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H17"
+    ]
   },
   {
     "id": "o219",
@@ -5542,7 +6047,10 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H20"
+    ]
   },
   {
     "id": "o220",
@@ -5563,7 +6071,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H22",
+      "H25"
+    ]
   },
   {
     "id": "o221",
@@ -5579,7 +6091,10 @@
       "D16"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H15"
+    ]
   },
   {
     "id": "o222",
@@ -5600,7 +6115,11 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H15",
+      "H18"
+    ]
   },
   {
     "id": "o223",
@@ -5619,7 +6138,10 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H21"
+    ]
   },
   {
     "id": "o224",
@@ -5638,7 +6160,10 @@
       "D17"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H16"
+    ]
   },
   {
     "id": "o225",
@@ -5659,7 +6184,10 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H20"
+    ]
   },
   {
     "id": "o226",
@@ -5679,7 +6207,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18"
+    ]
   },
   {
     "id": "o227",
@@ -5699,7 +6230,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18"
+    ]
   },
   {
     "id": "o228",
@@ -5722,7 +6256,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H19",
+      "H20"
+    ]
   },
   {
     "id": "o229",
@@ -5739,7 +6277,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "o230",
@@ -5762,7 +6303,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H18"
+    ]
   },
   {
     "id": "o231",
@@ -5784,7 +6328,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18"
+    ]
   },
   {
     "id": "o232",
@@ -5803,7 +6350,10 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H21"
+    ]
   },
   {
     "id": "o233",
@@ -5827,7 +6377,11 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o234",
@@ -5848,7 +6402,10 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H21"
+    ]
   },
   {
     "id": "o235",
@@ -5866,7 +6423,10 @@
       "D16"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H16"
+    ]
   },
   {
     "id": "o236",
@@ -5888,7 +6448,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H16"
+    ]
   },
   {
     "id": "o237",
@@ -5910,7 +6473,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20",
+      "H21"
+    ]
   },
   {
     "id": "o238",
@@ -5931,7 +6498,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18"
+    ]
   },
   {
     "id": "o239",
@@ -5951,7 +6521,10 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o240",
@@ -5971,7 +6544,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H16"
+    ]
   },
   {
     "id": "o241",
@@ -5992,7 +6568,10 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H24"
+    ]
   },
   {
     "id": "o242",
@@ -6029,7 +6608,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H17"
+    ]
   },
   {
     "id": "o244",
@@ -6048,7 +6630,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20"
+    ]
   },
   {
     "id": "o245",
@@ -6070,7 +6655,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H18",
+      "H21"
+    ]
   },
   {
     "id": "o246",
@@ -6087,7 +6676,10 @@
       "D17"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H16"
+    ]
   },
   {
     "id": "o247",
@@ -6106,7 +6698,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H18"
+    ]
   },
   {
     "id": "o248",
@@ -6130,7 +6725,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "o249",
@@ -6152,7 +6751,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H20",
+      "H21"
+    ]
   },
   {
     "id": "o250",
@@ -6171,7 +6774,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H18"
+    ]
   },
   {
     "id": "o251",
@@ -6194,7 +6800,11 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H16",
+      "H20"
+    ]
   },
   {
     "id": "o252",
@@ -6211,7 +6821,10 @@
       "D15"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H14"
+    ]
   },
   {
     "id": "o253",
@@ -6235,7 +6848,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "o254",
@@ -6254,7 +6870,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H17"
+    ]
   },
   {
     "id": "o255",
@@ -6279,7 +6898,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H22",
+      "H24"
+    ]
   },
   {
     "id": "o256",
@@ -6298,7 +6921,10 @@
       "D14"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H14"
+    ]
   },
   {
     "id": "o257",
@@ -6316,7 +6942,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H18"
+    ]
   },
   {
     "id": "o258",
@@ -6337,7 +6966,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H17",
+      "H22"
+    ]
   },
   {
     "id": "o259",
@@ -6359,7 +6992,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "o260",
@@ -6379,7 +7016,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H4",
+      "H20"
+    ]
   },
   {
     "id": "o261",
@@ -6402,7 +7042,10 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H21"
+    ]
   },
   {
     "id": "o262",
@@ -6424,7 +7067,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H22",
+      "H23"
+    ]
   },
   {
     "id": "o263",
@@ -6446,7 +7093,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19"
+    ]
   },
   {
     "id": "o264",
@@ -6469,7 +7119,12 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "o265",
@@ -6492,7 +7147,10 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "o266",
@@ -6513,7 +7171,10 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H22"
+    ]
   },
   {
     "id": "o267",
@@ -6535,7 +7196,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H20"
+    ]
   },
   {
     "id": "o268",
@@ -6556,7 +7220,10 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "o269",
@@ -6575,7 +7242,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H13"
+    ]
   },
   {
     "id": "o270",
@@ -6612,7 +7282,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H16"
+    ]
   },
   {
     "id": "o272",
@@ -6633,7 +7306,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H18",
+      "H19"
+    ]
   },
   {
     "id": "o273",
@@ -6653,7 +7330,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H19"
+    ]
   },
   {
     "id": "o274",
@@ -6678,7 +7358,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H22"
+    ]
   },
   {
     "id": "o275",
@@ -6700,7 +7383,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o276",
@@ -6718,7 +7404,10 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H18"
+    ]
   },
   {
     "id": "o277",
@@ -6737,7 +7426,10 @@
       "D17"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H17"
+    ]
   },
   {
     "id": "o278",
@@ -6757,7 +7449,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "o279",
@@ -6780,7 +7475,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H18",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o280",
@@ -6801,7 +7501,10 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H20"
+    ]
   },
   {
     "id": "o281",
@@ -6822,7 +7525,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "o282",
@@ -6883,7 +7590,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "o285",
@@ -6905,7 +7615,10 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "o286",
@@ -6949,7 +7662,11 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o288",
@@ -6970,7 +7687,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H17"
+    ]
   },
   {
     "id": "o289",
@@ -7013,7 +7733,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H16",
+      "H19"
+    ]
   },
   {
     "id": "o291",
@@ -7153,7 +7877,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "o298",
@@ -7177,7 +7905,13 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H15",
+      "H19",
+      "H20",
+      "H24"
+    ]
   },
   {
     "id": "o299",
@@ -7342,7 +8076,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H16",
+      "H20"
+    ]
   },
   {
     "id": "o307",
@@ -7365,7 +8103,10 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H22"
+    ]
   },
   {
     "id": "o308",
@@ -7385,7 +8126,10 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o309",
@@ -7408,7 +8152,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "o310",
@@ -7517,7 +8265,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H19",
+      "H21"
+    ]
   },
   {
     "id": "o315",
@@ -7536,7 +8289,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H22"
+    ]
   },
   {
     "id": "o316",
@@ -7553,7 +8309,10 @@
       "D15"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H17"
+    ]
   },
   {
     "id": "o317",
@@ -7597,7 +8356,10 @@
       "D17"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H17"
+    ]
   },
   {
     "id": "o319",
@@ -7621,7 +8383,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o320",
@@ -7643,7 +8409,11 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o321",
@@ -7663,7 +8433,10 @@
       "D16"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H15"
+    ]
   },
   {
     "id": "o322",
@@ -7687,7 +8460,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "o323",
@@ -7705,7 +8482,10 @@
       "D18"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H17"
+    ]
   },
   {
     "id": "o324",
@@ -7720,7 +8500,10 @@
     ],
     "double": [],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o325",
@@ -7737,7 +8520,10 @@
       "D15"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H13"
+    ]
   },
   {
     "id": "o326",
@@ -7751,7 +8537,10 @@
     ],
     "double": [],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H17"
+    ]
   },
   {
     "id": "o327",
@@ -7769,7 +8558,10 @@
       "D16"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H14"
+    ]
   },
   {
     "id": "o328",
@@ -7785,7 +8577,10 @@
       "D13"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H11"
+    ]
   },
   {
     "id": "o329",
@@ -7805,7 +8600,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H17",
+      "H23"
+    ]
   },
   {
     "id": "o330",
@@ -7844,7 +8643,10 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H18"
+    ]
   },
   {
     "id": "o332",
@@ -7867,7 +8669,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "o333",
@@ -8113,7 +8919,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "w002",
@@ -8467,7 +9277,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H14",
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "w018",
@@ -8488,7 +9303,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "w019",
@@ -8535,7 +9354,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H16",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "w021",
@@ -8560,7 +9384,12 @@
     "coop": [
       3
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H15",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "w022",
@@ -8603,7 +9432,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H5",
+      "H16",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "w024",
@@ -8650,7 +9484,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "w026",
@@ -8694,7 +9532,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "w028",
@@ -8742,7 +9584,12 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H20",
+      "H23",
+      "H24"
+    ]
   },
   {
     "id": "w030",
@@ -8878,7 +9725,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "w036",
@@ -8944,7 +9796,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "w039",
@@ -8965,7 +9821,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H24"
+    ]
   },
   {
     "id": "w040",
@@ -9488,7 +10348,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "w063",
@@ -9624,7 +10487,11 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H20",
+      "H24"
+    ]
   },
   {
     "id": "w069",
@@ -9648,7 +10515,13 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H9",
+      "H13",
+      "H17",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "w070",
@@ -9692,7 +10565,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H18",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "w072",
@@ -9740,7 +10618,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H8",
+      "H13",
+      "H19",
+      "H23"
+    ]
   },
   {
     "id": "w074",
@@ -9763,7 +10646,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H17",
+      "H20"
+    ]
   },
   {
     "id": "w075",
@@ -9811,7 +10698,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H18",
+      "H23",
+      "H25"
+    ]
   },
   {
     "id": "w077",
@@ -9833,7 +10725,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H21",
+      "H25"
+    ]
   },
   {
     "id": "w078",
@@ -9940,7 +10836,10 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19"
+    ]
   },
   {
     "id": "w083",
@@ -10109,7 +11008,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H6",
+      "H15",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "w091",
@@ -10195,7 +11099,12 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H16",
+      "H24",
+      "H25"
+    ]
   },
   {
     "id": "w095",
@@ -10599,7 +11508,12 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H17",
+      "H21",
+      "H22"
+    ]
   },
   {
     "id": "w113",
@@ -10619,7 +11533,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H17",
+      "H19"
+    ]
   },
   {
     "id": "w114",
@@ -10836,7 +11754,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "w124",
@@ -10858,7 +11780,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H18",
+      "H23"
+    ]
   },
   {
     "id": "w125",
@@ -10943,7 +11869,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H20",
+      "H24"
+    ]
   },
   {
     "id": "w129",
@@ -10964,7 +11894,11 @@
       "D27"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H19",
+      "H23",
+      "H26"
+    ]
   },
   {
     "id": "w130",
@@ -10986,7 +11920,12 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H20",
+      "H24",
+      "H26"
+    ]
   },
   {
     "id": "w131",
@@ -11007,7 +11946,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "w132",
@@ -11028,7 +11971,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H22",
+      "H24"
+    ]
   },
   {
     "id": "w133",
@@ -11051,7 +11998,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "w134",
@@ -13337,7 +14288,11 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H23",
+      "H25"
+    ]
   },
   {
     "id": "r003",
@@ -13357,7 +14312,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H23",
+      "H25"
+    ]
   },
   {
     "id": "r004",
@@ -13376,7 +14335,10 @@
       "D27"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H23",
+      "H26"
+    ]
   },
   {
     "id": "r005",
@@ -13394,7 +14356,10 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "r006",
@@ -13413,7 +14378,10 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18",
+      "H24"
+    ]
   },
   {
     "id": "r007",
@@ -13430,7 +14398,9 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H24"
+    ]
   },
   {
     "id": "r008",
@@ -13446,7 +14416,9 @@
       "D27"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H26"
+    ]
   },
   {
     "id": "r009",
@@ -13465,7 +14437,10 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H22",
+      "H25"
+    ]
   },
   {
     "id": "r010",
@@ -13482,7 +14457,9 @@
       "D20"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20"
+    ]
   },
   {
     "id": "r011",
@@ -13499,7 +14476,9 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H24"
+    ]
   },
   {
     "id": "r012",
@@ -13518,7 +14497,10 @@
       "D28"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H25",
+      "H27"
+    ]
   },
   {
     "id": "r013",
@@ -13534,7 +14516,9 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H22"
+    ]
   },
   {
     "id": "r014",
@@ -13553,7 +14537,10 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H26"
+    ]
   },
   {
     "id": "r015",
@@ -13569,7 +14556,9 @@
       "D19"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H18"
+    ]
   },
   {
     "id": "r016",
@@ -14281,7 +15270,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "rs002",
@@ -14303,7 +15296,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H15",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "rs003",
@@ -14328,7 +15326,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H11",
+      "H16",
+      "H18",
+      "H22"
+    ]
   },
   {
     "id": "rs004",
@@ -14353,7 +15356,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H17",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "rs005",
@@ -14374,7 +15382,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H20",
+      "H22"
+    ]
   },
   {
     "id": "rs006",
@@ -14397,7 +15409,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H20",
+      "H23"
+    ]
   },
   {
     "id": "rs007",
@@ -14419,7 +15435,11 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H16",
+      "H20"
+    ]
   },
   {
     "id": "rs008",
@@ -14440,7 +15460,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H18",
+      "H21"
+    ]
   },
   {
     "id": "rs009",
@@ -14465,7 +15489,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H19",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "rs010",
@@ -14488,7 +15517,12 @@
       "D21"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H15",
+      "H18",
+      "H21"
+    ]
   },
   {
     "id": "rs011",
@@ -14509,7 +15543,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H21",
+      "H24"
+    ]
   },
   {
     "id": "rs012",
@@ -14532,7 +15570,12 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H10",
+      "H15",
+      "H17",
+      "H21"
+    ]
   },
   {
     "id": "rs013",
@@ -14554,7 +15597,12 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H18",
+      "H22",
+      "H24"
+    ]
   },
   {
     "id": "rs014",
@@ -14575,7 +15623,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H21",
+      "H25"
+    ]
   },
   {
     "id": "rs015",
@@ -14597,7 +15649,12 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H17",
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "rs016",
@@ -14620,7 +15677,12 @@
       "D26"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H20",
+      "H24",
+      "H25"
+    ]
   },
   {
     "id": "rs017",
@@ -14646,7 +15708,12 @@
     "coop": [
       2
     ],
-    "halfdouble": []
+    "halfdouble": [
+      "H7",
+      "H12",
+      "H16",
+      "H18"
+    ]
   },
   {
     "id": "rs018",
@@ -14667,7 +15734,10 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H21"
+    ]
   },
   {
     "id": "rs019",
@@ -14688,7 +15758,11 @@
       "D27"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H24",
+      "H26"
+    ]
   },
   {
     "id": "rs020",
@@ -14709,7 +15783,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "rs021",
@@ -14732,7 +15810,11 @@
       "D22"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H12",
+      "H18",
+      "H20"
+    ]
   },
   {
     "id": "rs022",
@@ -14755,7 +15837,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H13",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "rs023",
@@ -14776,7 +15862,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H16",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "rs024",
@@ -14797,7 +15887,11 @@
       "D27"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H20",
+      "H23",
+      "H26"
+    ]
   },
   {
     "id": "rs025",
@@ -14819,7 +15913,11 @@
       "D25"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H15",
+      "H22",
+      "H25"
+    ]
   },
   {
     "id": "rs026",
@@ -14840,7 +15938,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H21",
+      "H24"
+    ]
   },
   {
     "id": "rs027",
@@ -14862,7 +15964,12 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H18",
+      "H21",
+      "H23"
+    ]
   },
   {
     "id": "rs028",
@@ -14885,7 +15992,11 @@
       "D23"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H14",
+      "H19",
+      "H22"
+    ]
   },
   {
     "id": "rs029",
@@ -14907,6 +16018,11 @@
       "D24"
     ],
     "coop": [],
-    "halfdouble": []
+    "halfdouble": [
+      "H17",
+      "H18",
+      "H21",
+      "H24"
+    ]
   }
 ]
